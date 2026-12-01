@@ -1,0 +1,39 @@
+{
+  "run_id": "20261124-ballfree-pl-01",
+  "protocol": "experiments/15-temporal-models/BALLFREE_PROTOCOL.md",
+  "front": "Premier League",
+  "reference_run": "experiments/15-temporal-models/runs/20261101-pl-four-cut-01",
+  "source_bank": "experiments/15-temporal-models/runs/20261101-sequences-exploration-01/sequence_bank.npz",
+  "feature_names": "experiments/15-temporal-models/runs/20261031-causal-prefixes-01/feature_names.json",
+  "cuts": {
+    "m0p2": -0.2,
+    "p0p0": 0.0,
+    "p0p2": 0.2,
+    "p0p6": 0.6
+  },
+  "views": [
+    "summary_matched",
+    "sequence_tabular",
+    "visibility_time"
+  ],
+  "arms": {
+    "ref": "tensor do corte sem alteração",
+    "players": "zera valor e máscara da bola (canais 0-1, 32-33) e das 5 somas around (canais 2-6, 34-38) em todos os slots; canal 64 e 65 só onde resta máscara de campo",
+    "strike_frozen": "zera os mesmos canais nos slots k>0 (t>=11); canal 64 onde resta máscara de bola ou campo, 65 onde resta máscara de campo; snapshot around do resumo vem do tensor com todos os canais zerados em k>0; em cortes <=0 reutiliza ref (identidade conferida)"
+  },
+  "fits": {
+    "family": "LogisticRegression liblinear, candidatos C 0.1/1, tol 1e-6, max_iter 2000, random_state 42; visibility_time C=1 sem seleção",
+    "selection": "rotação R2 do run de referência (calibra j, ajusta (j+1)%3, seleciona (j+2)%3), logloss não calibrada, empate 1e-6 favorece o primeiro",
+    "calibration": "sigmoide C 1e6, lbfgs, tol 1e-8, max_iter 1000, clip 1e-7 sobre OOF de treino",
+    "preprocessing": "ObservedScaler congelado, float32",
+    "threads": 2,
+    "seed": 42
+  },
+  "gate": {
+    "max_abs_dp": 0.0001,
+    "max_abs_dauc": 0.0001
+  },
+  "bootstrap": "bootstrap_partida.npz do run de referência (1000 draws, seed 20261101), report.boot_scores, IC 95% por percentis",
+  "perturbation_seed": 20261124,
+  "interpreter": "<redacted>"
+}

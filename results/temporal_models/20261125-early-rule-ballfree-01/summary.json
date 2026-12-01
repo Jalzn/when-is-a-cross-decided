@@ -1,0 +1,27 @@
+{
+  "addendum_sha256": "445df399c581d67fc1003421b8fcbfd1a4e329ed803a5998105b470514c847d1",
+  "primary_arm": "strike_frozen",
+  "primary_delta_brier": {
+    "estimate": 0.0014283462656157209,
+    "lo": 0.0008061815396187832,
+    "hi": 0.0019836433363486787
+  },
+  "reading": "antecipar tem custo probabilistico sem a bola pos-batida",
+  "between_arms_cost_difference": {
+    "ref_minus_strike_frozen": {
+      "estimate": 0.001843623989934623,
+      "lo": 0.0006728532731035235,
+      "hi": 0.002907642673442959
+    },
+    "ref_minus_players": {
+      "estimate": 0.0009179826087832577,
+      "lo": -0.0004884664685692014,
+      "hi": 0.0022066421340895923
+    }
+  },
+  "cost_smaller_without_ball": true,
+  "gate_passed": true,
+  "new_fits": 0,
+  "new_calibrators": 0,
+  "bootstrap_draws": 1000
+}

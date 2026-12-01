@@ -1,0 +1,13 @@
+{
+  "fit_keys": 54,
+  "completed": 54,
+  "missing": [],
+  "rows": 455916,
+  "fits": 1050,
+  "cpu_seconds_sum": 2836.898358854698,
+  "gpu_seconds_sum": 982.1701882029884,
+  "seconds_sum": 3819.0685470576864,
+  "peak_cuda_reserved_bytes": 13033799680,
+  "peak_cuda_reserved_gib": 12.138671875,
+  "claims_left": []
+}

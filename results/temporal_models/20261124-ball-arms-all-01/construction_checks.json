@@ -1,0 +1,66 @@
+{
+  "P": {
+    "p0p2": {
+      "rows": 6864,
+      "rows_changed": 6727,
+      "rows_fewer_than_two_valid": 137,
+      "speed_invariance_max_abs_diff": 2.842170943040401e-14,
+      "speed_invariance_input_max_change_m": 30.013722888432948,
+      "two_routes_max_abs_diff": 7.105427357601002e-15,
+      "speed_minus_v0_max_abs": 1.7763568394002505e-14,
+      "off_direction_max_abs_m": 3.9968028886505635e-15,
+      "other_channels_max_abs_diff": 0.0,
+      "strike_frozen_unchanged_by_post_perturbation": true,
+      "positive_control_ref_changes": true,
+      "median_first_segment_speed_m_per_s": 17.94901662522211
+    },
+    "p0p6": {
+      "rows": 6864,
+      "rows_changed": 6820,
+      "rows_fewer_than_two_valid": 44,
+      "speed_invariance_max_abs_diff": 1.0658141036401503e-13,
+      "speed_invariance_input_max_change_m": 53.03260357755279,
+      "two_routes_max_abs_diff": 7.105427357601002e-15,
+      "speed_minus_v0_max_abs": 1.7763568394002505e-14,
+      "off_direction_max_abs_m": 4.440892098500626e-15,
+      "other_channels_max_abs_diff": 0.0,
+      "strike_frozen_unchanged_by_post_perturbation": true,
+      "positive_control_ref_changes": true,
+      "median_first_segment_speed_m_per_s": 17.94901662522211
+    },
+    "arms_identical_at_strike": true,
+    "passed": true
+  },
+  "G": {
+    "p0p2": {
+      "rows": 10147,
+      "rows_changed": 9968,
+      "rows_fewer_than_two_valid": 179,
+      "speed_invariance_max_abs_diff": 3.552713678800501e-14,
+      "speed_invariance_input_max_change_m": 34.404898656018304,
+      "two_routes_max_abs_diff": 7.105427357601002e-15,
+      "speed_minus_v0_max_abs": 1.7763568394002505e-14,
+      "off_direction_max_abs_m": 3.9968028886505635e-15,
+      "other_channels_max_abs_diff": 0.0,
+      "strike_frozen_unchanged_by_post_perturbation": true,
+      "positive_control_ref_changes": true,
+      "median_first_segment_speed_m_per_s": 17.91934929179854
+    },
+    "p0p6": {
+      "rows": 10147,
+      "rows_changed": 10098,
+      "rows_fewer_than_two_valid": 49,
+      "speed_invariance_max_abs_diff": 2.984279490192421e-13,
+      "speed_invariance_input_max_change_m": 60.03024037056596,
+      "two_routes_max_abs_diff": 7.105427357601002e-15,
+      "speed_minus_v0_max_abs": 1.7763568394002505e-14,
+      "off_direction_max_abs_m": 4.440892098500626e-15,
+      "other_channels_max_abs_diff": 0.0,
+      "strike_frozen_unchanged_by_post_perturbation": true,
+      "positive_control_ref_changes": true,
+      "median_first_segment_speed_m_per_s": 17.91934929179854
+    },
+    "arms_identical_at_strike": true,
+    "passed": true
+  }
+}

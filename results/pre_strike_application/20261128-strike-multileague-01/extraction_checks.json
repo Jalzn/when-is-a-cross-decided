@@ -1,0 +1,96 @@
+{
+  "n_rows": 10147,
+  "n_matches": 1037,
+  "label_agreement_success": 1.0,
+  "label_agreement_shot": 1.0,
+  "opp_gk_found_share": 1.0,
+  "attack_side_positive_share": 1.0,
+  "players_at_strike_quantiles": [
+    19.0,
+    21.0,
+    22.0,
+    22.0
+  ],
+  "set_piece_share": 0.0,
+  "missing_nearest_opponent": 0,
+  "comp_season_counts": [
+    {
+      "comp_season": "brasileirao/2023",
+      "crosses": 2134,
+      "matches": 254,
+      "teams": 20,
+      "home_share": 0.5871602624179943,
+      "success_rate": 0.36457357075913777,
+      "shot_rate": 0.30178069353327086
+    },
+    {
+      "comp_season": "bundesliga/2025-2026",
+      "crosses": 262,
+      "matches": 23,
+      "teams": 18,
+      "home_share": 0.5229007633587787,
+      "success_rate": 0.4198473282442748,
+      "shot_rate": 0.32061068702290074
+    },
+    {
+      "comp_season": "champions-league/2023-2024",
+      "crosses": 877,
+      "matches": 92,
+      "teams": 32,
+      "home_share": 0.5701254275940707,
+      "success_rate": 0.37058152793614596,
+      "shot_rate": 0.3295324971493729
+    },
+    {
+      "comp_season": "premier-league/2023-2024",
+      "crosses": 2877,
+      "matches": 293,
+      "teams": 20,
+      "home_share": 0.5491831769204032,
+      "success_rate": 0.3583594021550226,
+      "shot_rate": 0.30761209593326383
+    },
+    {
+      "comp_season": "premier-league/2024-2025",
+      "crosses": 3987,
+      "matches": 374,
+      "teams": 20,
+      "home_share": 0.5435164283922749,
+      "success_rate": 0.3797341359418109,
+      "shot_rate": 0.326561324303988
+    },
+    {
+      "comp_season": "unknown/2024-2025",
+      "crosses": 10,
+      "matches": 1,
+      "teams": 2,
+      "home_share": 0.7,
+      "success_rate": 0.3,
+      "shot_rate": 0.1
+    }
+  ],
+  "pl_2024_2025_coherence_vs_20261125": {
+    "ref_pl_n": 3987,
+    "global_pl2425_n": 3987,
+    "overlap_n": 3987,
+    "y_success_agreement": 1.0,
+    "y_shot_agreement": 1.0,
+    "team_agreement": 1.0,
+    "dist_byline_max_abs_diff": 0.0,
+    "dist_goal_axis_max_abs_diff": 0.0,
+    "teammates_in_box_agreement": 1.0,
+    "opp_outfield_in_box_agreement": 1.0,
+    "box_balance_agreement": 1.0,
+    "nearest_opp_max_abs_diff": 0.0,
+    "score_corr_oof_vs_temporal": 0.7905882880184406,
+    "score_spearman_oof_vs_temporal": 0.7716946994336906
+  },
+  "input_sha256": {
+    "seq_pred": "feb3eb52cf9d905517164393a52b065acee796388af9be1ca4abda8714d1293b",
+    "sum_pred": "3fa52c9f84ad573aa294fda6aaadfa27edef4e5683895b152a39155a27f1deb3",
+    "cohort": "7303255680d3c63de8f335cc5af751e9f2ec763619a303ef576ff3a7333042a1",
+    "splits": "8513c1f8514e13ab02791cfc1138d87c4b5fce73c74d2df234fa67f0dce53312"
+  },
+  "situations_global_sha256": "60be4a228e79b2d454cb11aacd8ac2c8e9aba4991633b7d7e66aa72db8c9858e",
+  "situations_global_bytes": 620596
+}

@@ -1,0 +1,169 @@
+{
+  "frames_file_sha256": "235bf745ea3bc28c9a228d175eb6be30e2410a569c7e9f6f45d473b9a1288a16",
+  "n_frames": 359970,
+  "frames_per_match": {
+    "match_A": 178664,
+    "match_B": 181306
+  },
+  "match_level": {
+    "frames_with_raw_ball": 0.6673556129677473,
+    "max_raw_balls_per_frame": 1,
+    "raw_visibility": {
+      "VISIBLE": 0.6035,
+      "ESTIMATED": 0.3965
+    },
+    "smooth_visibility": {
+      "VISIBLE": 0.4028,
+      "NaN": 0.3326,
+      "ESTIMATED": 0.2646
+    },
+    "raw_and_smooth_visibility_equal": 0.9999916745758196,
+    "raw_z_equals_smooth_z": 0.9999916745758196,
+    "raw_visible_by_height": {
+      "z<0.3": 0.8538718662952646,
+      "0.3<=z<2": 0.1692144476057289,
+      "z>=2": 0.0005913342651327814
+    },
+    "n_frames_z>=2": 37204,
+    "raw_smooth_xy_distance_m": {
+      "p50": 2.7235638417338413,
+      "p90": 15.354110524543286,
+      "p99": 35.40411365861728
+    },
+    "players_visible_share": {
+      "smoothed": 0.317060919541968,
+      "raw": 0.3170303890423689,
+      "raw_equals_smoothed_counts": 0.9980276134122288
+    }
+  },
+  "crosses": {
+    "n": 20,
+    "n_with_flight_frames": 20,
+    "processed_ball_equals_raw_ballsSmoothed_max_abs_diff_m": 0.0,
+    "flight_frames_total": 931,
+    "flight_frames_raw_visible_share": 0.08163265306122448,
+    "crosses_with_zero_visible_flight_frames": 8,
+    "crosses_with_majority_visible_flight": 2,
+    "post06_raw_visible_share_median": 0.05555555555555555,
+    "strike_raw_visible": 11,
+    "strike_raw_smooth_dist_median_m": 3.3618149859859967,
+    "flight_raw_smooth_dist_median_of_medians_m": 4.927357700533454,
+    "smooth_exact_linear": 16,
+    "raw_exact_linear": 0,
+    "raw_chord_dev_median_m": 3.1159526885087363,
+    "raw_repeated_position_share_median": 0.4891252955082742,
+    "players_visible_share_pre2s_median": 0.6628787878787878,
+    "players_visible_share_post06_median": 0.7285353535353536,
+    "players_listed_mean_post06_median": 22.0,
+    "players_visible_share_post06_min_max": [
+      0.13131313131313133,
+      0.9090909090909091
+    ],
+    "box_players_mean_post06_median": 8.75,
+    "box_visible_share_pre2s_median": 0.7751432860262009,
+    "box_visible_share_post06_median": 0.9774305555555556,
+    "box_visible_share_post06_min_max": [
+      0.27350427350427353,
+      1.0
+    ],
+    "crosses_with_box_visible_share_post06_below_half": 3
+  },
+  "segments_between_events": {
+    "all": {
+      "n": 2000,
+      "raw_visible_share_mean": 0.6770438984793069,
+      "segments_all_estimated": 0.135,
+      "segments_all_visible": 0.3885,
+      "n_moving_5m": 1800,
+      "smooth_exact_linear_share_moving": 0.35055555555555556,
+      "raw_exact_linear_share_moving": 0.0005555555555555556,
+      "raw_chord_dev_median_m_moving": 4.248835973312254,
+      "raw_smooth_dist_median_m": 2.5500391984237147
+    },
+    "aerial_max_z>=2m": {
+      "n": 516,
+      "raw_visible_share_mean": 0.14292871568767593,
+      "segments_all_estimated": 0.45542635658914726,
+      "segments_all_visible": 0.0,
+      "n_moving_5m": 485,
+      "smooth_exact_linear_share_moving": 0.643298969072165,
+      "raw_exact_linear_share_moving": 0.0,
+      "raw_chord_dev_median_m_moving": 3.5346769060905454,
+      "raw_smooth_dist_median_m": 4.943624364801887
+    },
+    "ground_max_z<0.3m": {
+      "n": 986,
+      "raw_visible_share_mean": 0.9305605051073916,
+      "segments_all_estimated": 0.007099391480730223,
+      "segments_all_visible": 0.6866125760649088,
+      "n_moving_5m": 877,
+      "smooth_exact_linear_share_moving": 0.20410490307867732,
+      "raw_exact_linear_share_moving": 0.0011402508551881414,
+      "raw_chord_dev_median_m_moving": 4.629359624655819,
+      "raw_smooth_dist_median_m": 1.8091158085339618
+    },
+    "by_event_type_aerial": {
+      "CH": {
+        "n": 21,
+        "raw_visible_share_mean": 0.23226625475580012,
+        "segments_all_estimated": 0.19047619047619047,
+        "segments_all_visible": 0.0,
+        "n_moving_5m": 17,
+        "smooth_exact_linear_share_moving": 0.5882352941176471,
+        "raw_exact_linear_share_moving": 0.0,
+        "raw_chord_dev_median_m_moving": 1.8530582829474098,
+        "raw_smooth_dist_median_m": 5.207782637553147
+      },
+      "CL": {
+        "n": 53,
+        "raw_visible_share_mean": 0.17109512253051565,
+        "segments_all_estimated": 0.4528301886792453,
+        "segments_all_visible": 0.0,
+        "n_moving_5m": 50,
+        "smooth_exact_linear_share_moving": 0.56,
+        "raw_exact_linear_share_moving": 0.0,
+        "raw_chord_dev_median_m_moving": 4.342989081562433,
+        "raw_smooth_dist_median_m": 5.648307256713887
+      },
+      "CR": {
+        "n": 62,
+        "raw_visible_share_mean": 0.03880980973782553,
+        "segments_all_estimated": 0.5161290322580645,
+        "segments_all_visible": 0.0,
+        "n_moving_5m": 58,
+        "smooth_exact_linear_share_moving": 0.8620689655172413,
+        "raw_exact_linear_share_moving": 0.0,
+        "raw_chord_dev_median_m_moving": 3.089860641684396,
+        "raw_smooth_dist_median_m": 9.15128975905812
+      },
+      "PA": {
+        "n": 357,
+        "raw_visible_share_mean": 0.14407549731921804,
+        "segments_all_estimated": 0.47058823529411764,
+        "segments_all_visible": 0.0,
+        "n_moving_5m": 338,
+        "smooth_exact_linear_share_moving": 0.6390532544378699,
+        "raw_exact_linear_share_moving": 0.0,
+        "raw_chord_dev_median_m_moving": 3.7536182154805404,
+        "raw_smooth_dist_median_m": 4.272907762096959
+      },
+      "RE": {
+        "n": 14,
+        "raw_visible_share_mean": 0.3514257858385003,
+        "segments_all_estimated": 0.21428571428571427,
+        "segments_all_visible": 0.0,
+        "n_moving_5m": 13,
+        "smooth_exact_linear_share_moving": 0.38461538461538464,
+        "raw_exact_linear_share_moving": 0.0,
+        "raw_chord_dev_median_m_moving": 4.986418343985444,
+        "raw_smooth_dist_median_m": 3.925189395737771
+      }
+    }
+  },
+  "inputs": {
+    "data/xcross-processed/brasileirao/2023/12578/crosses.parquet": "887af3f46bd04f097bafde3cac44b4f8f3a3ce0fe69f90c4f4d08d06b5ecdc18",
+    "data/xcross-processed/brasileirao/2023/12578/ball.parquet": "ea6a6f4f3c85bc34c61f30687da56321fa432cfee41643bbe19b00dae45521d9",
+    "data/xcross-processed/bundesliga/2025-2026/48558/crosses.parquet": "c91ab6d00ddf7516102b538e7e5fbce37a8a4b0936ab498bce94507afb913041",
+    "data/xcross-processed/bundesliga/2025-2026/48558/ball.parquet": "e73c384e2630cb73e6133c308277d1efdaa1bdd307f8f196a986a4bbd1c709f9"
+  }
+}

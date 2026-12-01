@@ -1,0 +1,614 @@
+{
+  "seed": 42,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "cuts": {
+    "m1p8": -1.8,
+    "m1p0": -1.0,
+    "m0p2": -0.2,
+    "p0p0": 0.0,
+    "p0p2": 0.2,
+    "p0p4": 0.4,
+    "p0p6": 0.6
+  },
+  "bootstrap_n": 1000,
+  "calibration": "sigmoid on internal grouped OOF logits; base refit on full outer train",
+  "logreg": {
+    "C": 1.0,
+    "solver": "liblinear",
+    "tol": 1e-06,
+    "max_iter": 2000
+  },
+  "xgboost": {
+    "n_estimators": 200,
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "min_child_weight": 3,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1.0,
+    "reg_alpha": 0.0,
+    "tree_method": "hist",
+    "eval_metric": "logloss",
+    "objective": "binary:logistic",
+    "n_jobs": 2,
+    "verbosity": 0
+  },
+  "preprocessing": "median+missing indicators, keep empty; StandardScaler for logreg only; training folds only",
+  "model_selection": "none; fixed parameters",
+  "run_id": "20261124-ballfree-global-01",
+  "input_run": "20261031-causal-prefixes-01",
+  "reference_run": "20261101-grouped-baselines-01",
+  "protocol": "experiments/15-temporal-models/BALLFREE_PROTOCOL.md",
+  "created_at": "2026-11-24T11:17:22.453450-03:00",
+  "primary_views": [
+    "fields_noaround",
+    "union_strikefrozen",
+    "fields_ref",
+    "union_ref"
+  ],
+  "tasks": [
+    {
+      "key": "common_quality__success__fields_noaround__logreg__m1p8",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_noaround",
+      "model": "logreg",
+      "cut": "m1p8",
+      "seconds": -1.8,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_noaround__xgboost__m1p8",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_noaround",
+      "model": "xgboost",
+      "cut": "m1p8",
+      "seconds": -1.8,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_strikefrozen__logreg__m1p8",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_strikefrozen",
+      "model": "logreg",
+      "cut": "m1p8",
+      "seconds": -1.8,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_strikefrozen__xgboost__m1p8",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_strikefrozen",
+      "model": "xgboost",
+      "cut": "m1p8",
+      "seconds": -1.8,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_ref__logreg__m1p8",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_ref",
+      "model": "logreg",
+      "cut": "m1p8",
+      "seconds": -1.8,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_ref__xgboost__m1p8",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_ref",
+      "model": "xgboost",
+      "cut": "m1p8",
+      "seconds": -1.8,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_ref__logreg__m1p8",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_ref",
+      "model": "logreg",
+      "cut": "m1p8",
+      "seconds": -1.8,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_ref__xgboost__m1p8",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_ref",
+      "model": "xgboost",
+      "cut": "m1p8",
+      "seconds": -1.8,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_noaround__logreg__m1p0",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_noaround",
+      "model": "logreg",
+      "cut": "m1p0",
+      "seconds": -1.0,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_noaround__xgboost__m1p0",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_noaround",
+      "model": "xgboost",
+      "cut": "m1p0",
+      "seconds": -1.0,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_strikefrozen__logreg__m1p0",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_strikefrozen",
+      "model": "logreg",
+      "cut": "m1p0",
+      "seconds": -1.0,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_strikefrozen__xgboost__m1p0",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_strikefrozen",
+      "model": "xgboost",
+      "cut": "m1p0",
+      "seconds": -1.0,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_ref__logreg__m1p0",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_ref",
+      "model": "logreg",
+      "cut": "m1p0",
+      "seconds": -1.0,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_ref__xgboost__m1p0",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_ref",
+      "model": "xgboost",
+      "cut": "m1p0",
+      "seconds": -1.0,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_ref__logreg__m1p0",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_ref",
+      "model": "logreg",
+      "cut": "m1p0",
+      "seconds": -1.0,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_ref__xgboost__m1p0",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_ref",
+      "model": "xgboost",
+      "cut": "m1p0",
+      "seconds": -1.0,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_noaround__logreg__m0p2",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_noaround",
+      "model": "logreg",
+      "cut": "m0p2",
+      "seconds": -0.2,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_noaround__xgboost__m0p2",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_noaround",
+      "model": "xgboost",
+      "cut": "m0p2",
+      "seconds": -0.2,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_strikefrozen__logreg__m0p2",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_strikefrozen",
+      "model": "logreg",
+      "cut": "m0p2",
+      "seconds": -0.2,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_strikefrozen__xgboost__m0p2",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_strikefrozen",
+      "model": "xgboost",
+      "cut": "m0p2",
+      "seconds": -0.2,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_ref__logreg__m0p2",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_ref",
+      "model": "logreg",
+      "cut": "m0p2",
+      "seconds": -0.2,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_ref__xgboost__m0p2",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_ref",
+      "model": "xgboost",
+      "cut": "m0p2",
+      "seconds": -0.2,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_ref__logreg__m0p2",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_ref",
+      "model": "logreg",
+      "cut": "m0p2",
+      "seconds": -0.2,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_ref__xgboost__m0p2",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_ref",
+      "model": "xgboost",
+      "cut": "m0p2",
+      "seconds": -0.2,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_noaround__logreg__p0p0",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_noaround",
+      "model": "logreg",
+      "cut": "p0p0",
+      "seconds": 0.0,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_noaround__xgboost__p0p0",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_noaround",
+      "model": "xgboost",
+      "cut": "p0p0",
+      "seconds": 0.0,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_strikefrozen__logreg__p0p0",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_strikefrozen",
+      "model": "logreg",
+      "cut": "p0p0",
+      "seconds": 0.0,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_strikefrozen__xgboost__p0p0",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_strikefrozen",
+      "model": "xgboost",
+      "cut": "p0p0",
+      "seconds": 0.0,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_ref__logreg__p0p0",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_ref",
+      "model": "logreg",
+      "cut": "p0p0",
+      "seconds": 0.0,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_ref__xgboost__p0p0",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_ref",
+      "model": "xgboost",
+      "cut": "p0p0",
+      "seconds": 0.0,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_ref__logreg__p0p0",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_ref",
+      "model": "logreg",
+      "cut": "p0p0",
+      "seconds": 0.0,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_ref__xgboost__p0p0",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_ref",
+      "model": "xgboost",
+      "cut": "p0p0",
+      "seconds": 0.0,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_noaround__logreg__p0p2",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_noaround",
+      "model": "logreg",
+      "cut": "p0p2",
+      "seconds": 0.2,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_noaround__xgboost__p0p2",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_noaround",
+      "model": "xgboost",
+      "cut": "p0p2",
+      "seconds": 0.2,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_strikefrozen__logreg__p0p2",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_strikefrozen",
+      "model": "logreg",
+      "cut": "p0p2",
+      "seconds": 0.2,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_strikefrozen__xgboost__p0p2",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_strikefrozen",
+      "model": "xgboost",
+      "cut": "p0p2",
+      "seconds": 0.2,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_ref__logreg__p0p2",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_ref",
+      "model": "logreg",
+      "cut": "p0p2",
+      "seconds": 0.2,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_ref__xgboost__p0p2",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_ref",
+      "model": "xgboost",
+      "cut": "p0p2",
+      "seconds": 0.2,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_ref__logreg__p0p2",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_ref",
+      "model": "logreg",
+      "cut": "p0p2",
+      "seconds": 0.2,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_ref__xgboost__p0p2",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_ref",
+      "model": "xgboost",
+      "cut": "p0p2",
+      "seconds": 0.2,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_noaround__logreg__p0p4",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_noaround",
+      "model": "logreg",
+      "cut": "p0p4",
+      "seconds": 0.4,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_noaround__xgboost__p0p4",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_noaround",
+      "model": "xgboost",
+      "cut": "p0p4",
+      "seconds": 0.4,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_strikefrozen__logreg__p0p4",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_strikefrozen",
+      "model": "logreg",
+      "cut": "p0p4",
+      "seconds": 0.4,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_strikefrozen__xgboost__p0p4",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_strikefrozen",
+      "model": "xgboost",
+      "cut": "p0p4",
+      "seconds": 0.4,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_ref__logreg__p0p4",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_ref",
+      "model": "logreg",
+      "cut": "p0p4",
+      "seconds": 0.4,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_ref__xgboost__p0p4",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_ref",
+      "model": "xgboost",
+      "cut": "p0p4",
+      "seconds": 0.4,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_ref__logreg__p0p4",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_ref",
+      "model": "logreg",
+      "cut": "p0p4",
+      "seconds": 0.4,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_ref__xgboost__p0p4",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_ref",
+      "model": "xgboost",
+      "cut": "p0p4",
+      "seconds": 0.4,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_noaround__logreg__p0p6",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_noaround",
+      "model": "logreg",
+      "cut": "p0p6",
+      "seconds": 0.6,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_noaround__xgboost__p0p6",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_noaround",
+      "model": "xgboost",
+      "cut": "p0p6",
+      "seconds": 0.6,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_strikefrozen__logreg__p0p6",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_strikefrozen",
+      "model": "logreg",
+      "cut": "p0p6",
+      "seconds": 0.6,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_strikefrozen__xgboost__p0p6",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_strikefrozen",
+      "model": "xgboost",
+      "cut": "p0p6",
+      "seconds": 0.6,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_ref__logreg__p0p6",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_ref",
+      "model": "logreg",
+      "cut": "p0p6",
+      "seconds": 0.6,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__fields_ref__xgboost__p0p6",
+      "population": "common_quality",
+      "target": "success",
+      "view": "fields_ref",
+      "model": "xgboost",
+      "cut": "p0p6",
+      "seconds": 0.6,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_ref__logreg__p0p6",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_ref",
+      "model": "logreg",
+      "cut": "p0p6",
+      "seconds": 0.6,
+      "n": 10147
+    },
+    {
+      "key": "common_quality__success__union_ref__xgboost__p0p6",
+      "population": "common_quality",
+      "target": "success",
+      "view": "union_ref",
+      "model": "xgboost",
+      "cut": "p0p6",
+      "seconds": 0.6,
+      "n": 10147
+    }
+  ],
+  "device_requested": "cpu",
+  "note": "union_strikefrozen em cortes <= 0 é reajustada (sem reuse_of) e conferida contra union_ref."
+}

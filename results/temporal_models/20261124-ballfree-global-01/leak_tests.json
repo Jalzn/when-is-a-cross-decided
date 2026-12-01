@@ -1,0 +1,320 @@
+{
+  "around_sequence_indices": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "around_tabular_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    30,
+    31,
+    32,
+    33,
+    34,
+    60,
+    61,
+    62,
+    63,
+    64
+  ],
+  "around_names": [
+    "snapshot:entropy_attack_around",
+    "snapshot:entropy_defense_around",
+    "snapshot:entropy_general_around",
+    "snapshot:entropy_diff_around",
+    "snapshot:pitch_control_around",
+    "mean:entropy_attack_around",
+    "mean:entropy_defense_around",
+    "mean:entropy_general_around",
+    "mean:entropy_diff_around",
+    "mean:pitch_control_around",
+    "range:entropy_attack_around",
+    "range:entropy_defense_around",
+    "range:entropy_general_around",
+    "range:entropy_diff_around",
+    "range:pitch_control_around"
+  ],
+  "input_checks": {
+    "m1p8": {
+      "design_fields_equals_prefix_X_fields": true,
+      "design_ball_equals_prefix_X_ball": true,
+      "slot_k0_time_is_zero": true,
+      "no_ball_after_cut": true
+    },
+    "m1p0": {
+      "design_fields_equals_prefix_X_fields": true,
+      "design_ball_equals_prefix_X_ball": true,
+      "slot_k0_time_is_zero": true,
+      "no_ball_after_cut": true
+    },
+    "m0p2": {
+      "design_fields_equals_prefix_X_fields": true,
+      "design_ball_equals_prefix_X_ball": true,
+      "slot_k0_time_is_zero": true,
+      "no_ball_after_cut": true
+    },
+    "p0p0": {
+      "design_fields_equals_prefix_X_fields": true,
+      "design_ball_equals_prefix_X_ball": true,
+      "slot_k0_time_is_zero": true,
+      "no_ball_after_cut": true
+    },
+    "p0p2": {
+      "design_fields_equals_prefix_X_fields": true,
+      "design_ball_equals_prefix_X_ball": true,
+      "slot_k0_time_is_zero": true,
+      "no_ball_after_cut": true
+    },
+    "p0p4": {
+      "design_fields_equals_prefix_X_fields": true,
+      "design_ball_equals_prefix_X_ball": true,
+      "slot_k0_time_is_zero": true,
+      "no_ball_after_cut": true
+    },
+    "p0p6": {
+      "design_fields_equals_prefix_X_fields": true,
+      "design_ball_equals_prefix_X_ball": true,
+      "slot_k0_time_is_zero": true,
+      "no_ball_after_cut": true
+    }
+  },
+  "two_routes": {
+    "m1p8": {
+      "recode_ref_fields_equals_X_fields": true,
+      "recode_ref_ball_equals_X_ball": true,
+      "union_strikefrozen_routes_equal": true,
+      "union_strikefrozen_same_nan_positions": true,
+      "union_strikefrozen_max_abs_diff": 0.0,
+      "fields_noaround_routes_equal": true,
+      "union_strikefrozen_equals_union_ref": true,
+      "n_nan_union_strikefrozen": 43262,
+      "subset_variant_equal": true,
+      "subset_variant_same_nan_positions": true,
+      "subset_variant_max_abs_diff": 0.0
+    },
+    "m1p0": {
+      "recode_ref_fields_equals_X_fields": true,
+      "recode_ref_ball_equals_X_ball": true,
+      "union_strikefrozen_routes_equal": true,
+      "union_strikefrozen_same_nan_positions": true,
+      "union_strikefrozen_max_abs_diff": 0.0,
+      "fields_noaround_routes_equal": true,
+      "union_strikefrozen_equals_union_ref": true,
+      "n_nan_union_strikefrozen": 41814,
+      "subset_variant_equal": false,
+      "subset_variant_same_nan_positions": true,
+      "subset_variant_max_abs_diff": 3.552713678800501e-15
+    },
+    "m0p2": {
+      "recode_ref_fields_equals_X_fields": true,
+      "recode_ref_ball_equals_X_ball": true,
+      "union_strikefrozen_routes_equal": true,
+      "union_strikefrozen_same_nan_positions": true,
+      "union_strikefrozen_max_abs_diff": 0.0,
+      "fields_noaround_routes_equal": true,
+      "union_strikefrozen_equals_union_ref": true,
+      "n_nan_union_strikefrozen": 41221,
+      "subset_variant_equal": false,
+      "subset_variant_same_nan_positions": true,
+      "subset_variant_max_abs_diff": 3.552713678800501e-15
+    },
+    "p0p0": {
+      "recode_ref_fields_equals_X_fields": true,
+      "recode_ref_ball_equals_X_ball": true,
+      "union_strikefrozen_routes_equal": true,
+      "union_strikefrozen_same_nan_positions": true,
+      "union_strikefrozen_max_abs_diff": 0.0,
+      "fields_noaround_routes_equal": true,
+      "union_strikefrozen_equals_union_ref": true,
+      "n_nan_union_strikefrozen": 30821,
+      "subset_variant_equal": false,
+      "subset_variant_same_nan_positions": true,
+      "subset_variant_max_abs_diff": 3.552713678800501e-15
+    },
+    "p0p2": {
+      "recode_ref_fields_equals_X_fields": true,
+      "recode_ref_ball_equals_X_ball": true,
+      "union_strikefrozen_routes_equal": true,
+      "union_strikefrozen_same_nan_positions": true,
+      "union_strikefrozen_max_abs_diff": 0.0,
+      "fields_noaround_routes_equal": true,
+      "union_strikefrozen_equals_union_ref": false,
+      "n_nan_union_strikefrozen": 5446,
+      "subset_variant_equal": false,
+      "subset_variant_same_nan_positions": true,
+      "subset_variant_max_abs_diff": 3.552713678800501e-15
+    },
+    "p0p4": {
+      "recode_ref_fields_equals_X_fields": true,
+      "recode_ref_ball_equals_X_ball": true,
+      "union_strikefrozen_routes_equal": true,
+      "union_strikefrozen_same_nan_positions": true,
+      "union_strikefrozen_max_abs_diff": 0.0,
+      "fields_noaround_routes_equal": true,
+      "union_strikefrozen_equals_union_ref": false,
+      "n_nan_union_strikefrozen": 5446,
+      "subset_variant_equal": false,
+      "subset_variant_same_nan_positions": true,
+      "subset_variant_max_abs_diff": 3.552713678800501e-15
+    },
+    "p0p6": {
+      "recode_ref_fields_equals_X_fields": true,
+      "recode_ref_ball_equals_X_ball": true,
+      "union_strikefrozen_routes_equal": true,
+      "union_strikefrozen_same_nan_positions": true,
+      "union_strikefrozen_max_abs_diff": 0.0,
+      "fields_noaround_routes_equal": true,
+      "union_strikefrozen_equals_union_ref": false,
+      "n_nan_union_strikefrozen": 5446,
+      "subset_variant_equal": false,
+      "subset_variant_same_nan_positions": true,
+      "subset_variant_max_abs_diff": 3.552713678800501e-15
+    }
+  },
+  "perturbation": {
+    "m1p8": {
+      "strike_frozen_post_values": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      },
+      "players_all_slots_values": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      },
+      "strike_frozen_post_masks": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      },
+      "players_all_slots_masks": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      }
+    },
+    "m1p0": {
+      "strike_frozen_post_values": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      },
+      "players_all_slots_values": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      },
+      "strike_frozen_post_masks": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      },
+      "players_all_slots_masks": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      }
+    },
+    "m0p2": {
+      "strike_frozen_post_values": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      },
+      "players_all_slots_values": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      },
+      "strike_frozen_post_masks": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      },
+      "players_all_slots_masks": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      }
+    },
+    "p0p0": {
+      "strike_frozen_post_values": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      },
+      "players_all_slots_values": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      },
+      "strike_frozen_post_masks": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      },
+      "players_all_slots_masks": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      }
+    },
+    "p0p2": {
+      "strike_frozen_post_values": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      },
+      "players_all_slots_values": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      },
+      "positive_control_ref_post_values_changes": true,
+      "strike_frozen_post_masks": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      },
+      "players_all_slots_masks": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      },
+      "positive_control_ref_post_masks_changes": true
+    },
+    "p0p4": {
+      "strike_frozen_post_values": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      },
+      "players_all_slots_values": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      },
+      "positive_control_ref_post_values_changes": true,
+      "strike_frozen_post_masks": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      },
+      "players_all_slots_masks": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      },
+      "positive_control_ref_post_masks_changes": true
+    },
+    "p0p6": {
+      "strike_frozen_post_values": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      },
+      "players_all_slots_values": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      },
+      "positive_control_ref_post_values_changes": true,
+      "strike_frozen_post_masks": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      },
+      "players_all_slots_masks": {
+        "source_changed": true,
+        "matrix_unchanged": true
+      },
+      "positive_control_ref_post_masks_changes": true
+    }
+  },
+  "strikefrozen_equals_union_ref_cuts_le_0": true,
+  "p0p2_fields_block_unchanged": true,
+  "all_two_route_checks_pass": true,
+  "all_perturbation_checks_pass": true,
+  "all_positive_controls_detect_change": true,
+  "note": "Perturbação 'values': bola recebe N(5e3,1e3) e somas around N(-5e3,1e3) nos slots; 'masks': máscaras de bola e around invertidas nos slots. Recodificação usa field_summary/ball_summary congeladas de runs/20261031-causal-prefixes-01/source/prefixes.py."
+}

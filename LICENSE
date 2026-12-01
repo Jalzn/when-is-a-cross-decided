@@ -1,0 +1,35 @@
+MIT License
+
+Copyright (c) 2026 SSAC27 Research Authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Data Licensing Note:
+- Code, protocols, and scripts in this repository are licensed under the MIT License above.
+- Derived DFL / TRACAB Gen5 tables (`data/predictions/dfl_*.parquet`, `results/dfl_external/`)
+  are derived from the open DFL dataset (DOI: 10.6084/m9.figshare.28196177) released under CC-BY 4.0.
+- SkillCorner Open Data summaries (`results/ball_audit/20261128-multifeed-audit-01/skillcorner_*`)
+  are derived from SkillCorner Open Data (MIT License, https://github.com/SkillCorner/opendata).
+- Metrica Sports Open Data summaries (`results/ball_audit/20261128-multifeed-audit-01/metrica_*`)
+  are derived from Metrica Sports Sample Data (https://github.com/metrica-sports/sample-data).
+- Primary dataset artifacts (`data/crosses_features_anon.parquet`, `data/instant_sums_anon.parquet`,
+  and anonymized model prediction tables) contain exclusively anonymized derived tables and model
+  predictions from commercial broadcast tracking; no raw tracking or video is redistributed.

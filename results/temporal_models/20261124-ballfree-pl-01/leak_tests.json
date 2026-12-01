@@ -1,0 +1,424 @@
+{
+  "around_indices_field": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "around_names": [
+    "entropy_attack_around",
+    "entropy_defense_around",
+    "entropy_general_around",
+    "entropy_diff_around",
+    "pitch_control_around"
+  ],
+  "channels_dropped": {
+    "ball_values": [
+      0,
+      1
+    ],
+    "around_values": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "ball_masks": [
+      32,
+      33
+    ],
+    "around_masks": [
+      34,
+      35,
+      36,
+      37,
+      38
+    ]
+  },
+  "cuts": {
+    "m0p2": {
+      "tensor_reencoded_from_bank_equal": true,
+      "around_mask_equals_ball_mask_where_fields": true,
+      "non_around_always_present_where_fields": true,
+      "slots_with_field_without_ball": 10721,
+      "strike_frozen_summary_checks": {
+        "around_mean_range_equal": true,
+        "ball_block_equal": true,
+        "around_snapshot_changed_rows": 0
+      },
+      "shapes": {
+        "summary_matched": [
+          6864,
+          672
+        ],
+        "sequence_tabular": [
+          6864,
+          924
+        ],
+        "visibility_time": [
+          6864,
+          476
+        ]
+      },
+      "shapes_equal_across_arms": true,
+      "players_drop_channels_all_zero": true,
+      "players_summary_around_ball_cols_invalid": true,
+      "strike_frozen_post_drop_channels_zero": true,
+      "strike_frozen_equals_ref": {
+        "summary_matched": true,
+        "sequence_tabular": true,
+        "visibility_time": true
+      },
+      "ref_post_slots_all_zero": true,
+      "tensor_perturbation": {
+        "strike_frozen_post": {
+          "summary_matched": true,
+          "sequence_tabular": true,
+          "visibility_time": true
+        },
+        "players_post": {
+          "summary_matched": true,
+          "sequence_tabular": true,
+          "visibility_time": true
+        },
+        "players_all_slots": {
+          "summary_matched": true,
+          "sequence_tabular": true,
+          "visibility_time": true
+        },
+        "ref_changed_post (controle: deve ser False)": {
+          "summary_matched": false,
+          "sequence_tabular": false,
+          "visibility_time": false
+        },
+        "ref_changed_all (controle: deve ser False)": {
+          "summary_matched": false,
+          "sequence_tabular": false,
+          "visibility_time": false
+        }
+      },
+      "source_perturbation": {
+        "strike_frozen_post": {
+          "summary_matched": true,
+          "sequence_tabular": true,
+          "visibility_time": true
+        },
+        "players_all_slots": {
+          "summary_matched": true,
+          "sequence_tabular": true,
+          "visibility_time": true
+        },
+        "ref_unchanged_post (controle; False esperado só se o corte libera slots k>0)": {
+          "summary_matched": true,
+          "sequence_tabular": true,
+          "visibility_time": true
+        },
+        "ref_unchanged_all (controle: deve ser False)": {
+          "summary_matched": false,
+          "sequence_tabular": false,
+          "visibility_time": false
+        }
+      },
+      "passed": true
+    },
+    "p0p0": {
+      "tensor_reencoded_from_bank_equal": true,
+      "around_mask_equals_ball_mask_where_fields": true,
+      "non_around_always_present_where_fields": true,
+      "slots_with_field_without_ball": 11921,
+      "strike_frozen_summary_checks": {
+        "around_mean_range_equal": true,
+        "ball_block_equal": true,
+        "around_snapshot_changed_rows": 0
+      },
+      "shapes": {
+        "summary_matched": [
+          6864,
+          672
+        ],
+        "sequence_tabular": [
+          6864,
+          924
+        ],
+        "visibility_time": [
+          6864,
+          476
+        ]
+      },
+      "shapes_equal_across_arms": true,
+      "players_drop_channels_all_zero": true,
+      "players_summary_around_ball_cols_invalid": true,
+      "strike_frozen_post_drop_channels_zero": true,
+      "strike_frozen_equals_ref": {
+        "summary_matched": true,
+        "sequence_tabular": true,
+        "visibility_time": true
+      },
+      "ref_post_slots_all_zero": true,
+      "tensor_perturbation": {
+        "strike_frozen_post": {
+          "summary_matched": true,
+          "sequence_tabular": true,
+          "visibility_time": true
+        },
+        "players_post": {
+          "summary_matched": true,
+          "sequence_tabular": true,
+          "visibility_time": true
+        },
+        "players_all_slots": {
+          "summary_matched": true,
+          "sequence_tabular": true,
+          "visibility_time": true
+        },
+        "ref_changed_post (controle: deve ser False)": {
+          "summary_matched": false,
+          "sequence_tabular": false,
+          "visibility_time": false
+        },
+        "ref_changed_all (controle: deve ser False)": {
+          "summary_matched": false,
+          "sequence_tabular": false,
+          "visibility_time": false
+        }
+      },
+      "source_perturbation": {
+        "strike_frozen_post": {
+          "summary_matched": true,
+          "sequence_tabular": true,
+          "visibility_time": true
+        },
+        "players_all_slots": {
+          "summary_matched": true,
+          "sequence_tabular": true,
+          "visibility_time": true
+        },
+        "ref_unchanged_post (controle; False esperado só se o corte libera slots k>0)": {
+          "summary_matched": true,
+          "sequence_tabular": true,
+          "visibility_time": true
+        },
+        "ref_unchanged_all (controle: deve ser False)": {
+          "summary_matched": false,
+          "sequence_tabular": false,
+          "visibility_time": false
+        }
+      },
+      "passed": true
+    },
+    "p0p2": {
+      "tensor_reencoded_from_bank_equal": true,
+      "around_mask_equals_ball_mask_where_fields": true,
+      "non_around_always_present_where_fields": true,
+      "slots_with_field_without_ball": 12044,
+      "strike_frozen_summary_checks": {
+        "around_mean_range_equal": true,
+        "ball_block_equal": true,
+        "around_snapshot_changed_rows": 0
+      },
+      "shapes": {
+        "summary_matched": [
+          6864,
+          672
+        ],
+        "sequence_tabular": [
+          6864,
+          924
+        ],
+        "visibility_time": [
+          6864,
+          476
+        ]
+      },
+      "shapes_equal_across_arms": true,
+      "players_drop_channels_all_zero": true,
+      "players_summary_around_ball_cols_invalid": true,
+      "strike_frozen_post_drop_channels_zero": true,
+      "tensor_perturbation": {
+        "strike_frozen_post": {
+          "summary_matched": true,
+          "sequence_tabular": true,
+          "visibility_time": true
+        },
+        "players_post": {
+          "summary_matched": true,
+          "sequence_tabular": true,
+          "visibility_time": true
+        },
+        "players_all_slots": {
+          "summary_matched": true,
+          "sequence_tabular": true,
+          "visibility_time": true
+        },
+        "ref_changed_post (controle: deve ser False)": {
+          "summary_matched": false,
+          "sequence_tabular": false,
+          "visibility_time": false
+        },
+        "ref_changed_all (controle: deve ser False)": {
+          "summary_matched": false,
+          "sequence_tabular": false,
+          "visibility_time": false
+        }
+      },
+      "source_perturbation": {
+        "strike_frozen_post": {
+          "summary_matched": true,
+          "sequence_tabular": true,
+          "visibility_time": true
+        },
+        "players_all_slots": {
+          "summary_matched": true,
+          "sequence_tabular": true,
+          "visibility_time": true
+        },
+        "ref_unchanged_post (controle; False esperado só se o corte libera slots k>0)": {
+          "summary_matched": false,
+          "sequence_tabular": false,
+          "visibility_time": false
+        },
+        "ref_unchanged_all (controle: deve ser False)": {
+          "summary_matched": false,
+          "sequence_tabular": false,
+          "visibility_time": false
+        }
+      },
+      "two_routes_strike_frozen": {
+        "summary_matched_exact": true,
+        "summary_matched_max_abs": 0.0,
+        "sequence_tabular_exact": true,
+        "visibility_time_exact": true,
+        "route_b": "composição: campos não around do corte; around (snapshot/média/amplitude) do resumo ref +0,2 s; bloco de bola do resumo ref 0 s; máscaras/tempos por operação de colunas"
+      },
+      "passed": true
+    },
+    "p0p6": {
+      "tensor_reencoded_from_bank_equal": true,
+      "around_mask_equals_ball_mask_where_fields": true,
+      "non_around_always_present_where_fields": true,
+      "slots_with_field_without_ball": 12203,
+      "strike_frozen_summary_checks": {
+        "around_mean_range_equal": true,
+        "ball_block_equal": true,
+        "around_snapshot_changed_rows": 6741
+      },
+      "shapes": {
+        "summary_matched": [
+          6864,
+          672
+        ],
+        "sequence_tabular": [
+          6864,
+          924
+        ],
+        "visibility_time": [
+          6864,
+          476
+        ]
+      },
+      "shapes_equal_across_arms": true,
+      "players_drop_channels_all_zero": true,
+      "players_summary_around_ball_cols_invalid": true,
+      "strike_frozen_post_drop_channels_zero": true,
+      "tensor_perturbation": {
+        "strike_frozen_post": {
+          "summary_matched": true,
+          "sequence_tabular": true,
+          "visibility_time": true
+        },
+        "players_post": {
+          "summary_matched": true,
+          "sequence_tabular": true,
+          "visibility_time": true
+        },
+        "players_all_slots": {
+          "summary_matched": true,
+          "sequence_tabular": true,
+          "visibility_time": true
+        },
+        "ref_changed_post (controle: deve ser False)": {
+          "summary_matched": false,
+          "sequence_tabular": false,
+          "visibility_time": false
+        },
+        "ref_changed_all (controle: deve ser False)": {
+          "summary_matched": false,
+          "sequence_tabular": false,
+          "visibility_time": false
+        }
+      },
+      "source_perturbation": {
+        "strike_frozen_post": {
+          "summary_matched": true,
+          "sequence_tabular": true,
+          "visibility_time": true
+        },
+        "players_all_slots": {
+          "summary_matched": true,
+          "sequence_tabular": true,
+          "visibility_time": true
+        },
+        "ref_unchanged_post (controle; False esperado só se o corte libera slots k>0)": {
+          "summary_matched": false,
+          "sequence_tabular": false,
+          "visibility_time": false
+        },
+        "ref_unchanged_all (controle: deve ser False)": {
+          "summary_matched": false,
+          "sequence_tabular": false,
+          "visibility_time": false
+        }
+      },
+      "two_routes_strike_frozen": {
+        "summary_matched_exact": true,
+        "summary_matched_max_abs": 0.0,
+        "sequence_tabular_exact": true,
+        "visibility_time_exact": true,
+        "route_b": "composição: campos não around do corte; around (snapshot/média/amplitude) do resumo ref +0,2 s; bloco de bola do resumo ref 0 s; máscaras/tempos por operação de colunas"
+      },
+      "passed": true
+    }
+  },
+  "passed": true,
+  "arm_hashes": {
+    "ref|m0p2|summary_matched": "ff08df988e2e15baadab7bd2fe3f2f77c8189d8420fb195a9af04d0be28eb6d6",
+    "ref|m0p2|sequence_tabular": "6725dd79ef5cc1afa5c5138ff3c2012b664b539b53b9721d1498f1ee8948d2bf",
+    "ref|m0p2|visibility_time": "24d300d0d6697a0262e522784a0bf2030a1954eaf789b5769cc27bd2342cfe92",
+    "players|m0p2|summary_matched": "a25eb711947fee00d13c78b6bb0b26d91edef056338d2ad305744d693ca5c2ae",
+    "players|m0p2|sequence_tabular": "7137df12fa4e1c79aeb3b021f6e8164e740743945da1e37bf1e790339e023c4a",
+    "players|m0p2|visibility_time": "d6a128bcb2bb2332c7874a49b57bc699cc8d0c30071a461d3fbaa09dafaee745",
+    "strike_frozen|m0p2|summary_matched": "ff08df988e2e15baadab7bd2fe3f2f77c8189d8420fb195a9af04d0be28eb6d6",
+    "strike_frozen|m0p2|sequence_tabular": "6725dd79ef5cc1afa5c5138ff3c2012b664b539b53b9721d1498f1ee8948d2bf",
+    "strike_frozen|m0p2|visibility_time": "24d300d0d6697a0262e522784a0bf2030a1954eaf789b5769cc27bd2342cfe92",
+    "ref|p0p0|summary_matched": "9dabd370527081d858024487710364825b5682f67bc08204c04c6b6225ec15c7",
+    "ref|p0p0|sequence_tabular": "3236dd3a5a91b199c1718422ede6bf691b454891d1664225ae26c2e1ded939e5",
+    "ref|p0p0|visibility_time": "f380bd963186c6353de136fab625318e89995c2381a84c49e71868fa048ac248",
+    "players|p0p0|summary_matched": "b40dcf981d315bd74950c2f9ccfba18b6380971d4da24e598f75387e012d55f3",
+    "players|p0p0|sequence_tabular": "06ef997982812b544bab099337a66d36dc716cae5c5d06716c22fd3bfcde7753",
+    "players|p0p0|visibility_time": "8d4c75940be42fb25de1e230437ea0a1089db3bbd605b5d1f75d4392a0e5c13a",
+    "strike_frozen|p0p0|summary_matched": "9dabd370527081d858024487710364825b5682f67bc08204c04c6b6225ec15c7",
+    "strike_frozen|p0p0|sequence_tabular": "3236dd3a5a91b199c1718422ede6bf691b454891d1664225ae26c2e1ded939e5",
+    "strike_frozen|p0p0|visibility_time": "f380bd963186c6353de136fab625318e89995c2381a84c49e71868fa048ac248",
+    "ref|p0p2|summary_matched": "72d9984a604710ef43d1cc699c8303f6d84142556117d8dcd1ae5b946179a50b",
+    "ref|p0p2|sequence_tabular": "849a145f625597731f7c223bad7465ba5b35cd59acc4dd43496447420c95fcdd",
+    "ref|p0p2|visibility_time": "ce647072bd798382f1852dabc58dfb76593046eb3499a7f02de1214e37c22c5b",
+    "players|p0p2|summary_matched": "7717cedbdbb8a22a4e0c7efae574b55d4af3ef65a46b4ad2f521cf6037177a00",
+    "players|p0p2|sequence_tabular": "f2c29bda21f08c4bcee6071bda84df6f5433314651706178d756f71972805cd0",
+    "players|p0p2|visibility_time": "71c493fa8b3046a8fe0e8a7c2ec04c6e9b1524878b7f36ba1dbafe35e428a20d",
+    "strike_frozen|p0p2|summary_matched": "320c3b119eb5a4d7548a986bbf0af58277f7ee98f39e062bff4db672eaf03784",
+    "strike_frozen|p0p2|sequence_tabular": "c636927dceee09af18ce2daf7ca4b071c9c1a3ce84658f5b51d7f798e907eb72",
+    "strike_frozen|p0p2|visibility_time": "18f8d41e06f6d54ebcb7c95713a061235d6d48ace1cb0170555c0db5a563f4cd",
+    "ref|p0p6|summary_matched": "63b05c047f30048ee86c6cd6ffcb9f48bb3cd1eddf6eee1207febc7211289317",
+    "ref|p0p6|sequence_tabular": "fd27b0944a7c6da58430508e71ee8598473a4ca3205ddcda1101d9b7f2c316e5",
+    "ref|p0p6|visibility_time": "38c41fdc28e62ee324d6544101a6d7976b02e5fbb7f38b1e7a3b1eb6fb95d07e",
+    "players|p0p6|summary_matched": "df74bb895d547667349b0742b895ce4e6cff1433ed612bc04dab2266073778a9",
+    "players|p0p6|sequence_tabular": "b1958a41fadfbd4ab485f02bbfbac077275d37d7491057a05fc3da4e7cb5aa50",
+    "players|p0p6|visibility_time": "bd52eb9ce79ff1832979300961be1df43f93d276fe07b5e4a524045a595ceacb",
+    "strike_frozen|p0p6|summary_matched": "1454de8ef010d16201517900b380f673d75a7d6a53329685de9e17e3c6c245e6",
+    "strike_frozen|p0p6|sequence_tabular": "46931c30a4b82140488a34b68ef969acb1ad42629fc7dc82d6f2f7804efc6f65",
+    "strike_frozen|p0p6|visibility_time": "1764c1f4854a7a23510c42cf99ccb370bf124f1cb8651dfc84758c5bd1ba43ea"
+  },
+  "perturbation_seed": 20261124
+}

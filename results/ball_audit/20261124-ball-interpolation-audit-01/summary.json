@@ -1,0 +1,55 @@
+{
+  "tolerance_ball_m": 0.0105,
+  "tolerance_player_m": 0.0015,
+  "inputs": {
+    "ball_and_crosses_files": 2142,
+    "combined_sha256": "fb9fa21091628d6f91fa1d724a766362a2783801d42d84d24f06d0239f81ad0b"
+  },
+  "frame_level": {
+    "crosses_with_ball_rows": 10871,
+    "crosses_with_3plus_frames": 10817,
+    "first_ball_frame_equals_start_frame_share": 0.9843620642075246,
+    "share_full_window_exact_linear_all": 0.9167051862808542,
+    "windows_open_beyond_0p6_n": 10274,
+    "share_full_window_exact_linear": 0.9123029005255986,
+    "share_exact_linear_through_0p6": 0.9909480241386023,
+    "dev_full_quantiles_m": {
+      "0.5": 0.008163265306118994,
+      "0.9": 0.009677419354839501,
+      "0.99": 16.324869565217394
+    },
+    "median_duration_s_full_linear": 1.4347681014347682,
+    "median_duration_s_not_full_linear": 3.1031031031031033,
+    "success_rate_full_linear": 0.37031900138696255,
+    "success_rate_not_full_linear": 0.3706992230854606,
+    "z_step_held_share": 0.9991240023359937
+  },
+  "model_input_slots": {
+    "prefix_sha256": "e795fd4598dd1096f3da5035deae92cbe28ff57eeba097e11322ea5fa60355c5",
+    "cohort_n": 10147,
+    "four_post_strike_slots_valid_n": 9963,
+    "share_exact_linear_given_valid": 0.9940780889290375,
+    "share_exact_linear_of_cohort": 0.9760520350842613,
+    "deviation_quantiles_m": {
+      "0.5": 0.006666666666664156,
+      "0.9": 0.006666666666667709,
+      "0.99": 0.006666666666674814
+    },
+    "strike_is_velocity_knot_share": 1.0,
+    "strike_knot_n": 8284,
+    "pre_strike_m0p6_to_0_valid_n": 8255,
+    "pre_strike_share_exact_linear": 0.3143549364021805
+  },
+  "player_contrast": {
+    "matches": 80,
+    "crosses": 819,
+    "player_tracks": 17964,
+    "moving_tracks_gt_0p5m": 13838,
+    "share_exact_linear_among_moving": 0.0005781182251770487,
+    "chord_deviation_quantiles_m_among_moving": {
+      "0.1": 0.010222222222221689,
+      "0.5": 0.028777777777776237,
+      "0.9": 0.06300000000000239
+    }
+  }
+}

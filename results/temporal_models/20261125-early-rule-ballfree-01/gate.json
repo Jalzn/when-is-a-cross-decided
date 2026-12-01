@@ -1,0 +1,26 @@
+{
+  "threshold_abs_diff": [
+    1.4418856864040208e-07,
+    1.899687863682331e-07
+  ],
+  "test_stage_n_ref": [
+    836,
+    1031,
+    2120
+  ],
+  "test_stage_n_original": [
+    836,
+    1031,
+    2120
+  ],
+  "stage_disagreements": 0,
+  "primary_brier_ref": 0.003271970255550344,
+  "primary_brier_original": 0.0032719874743948,
+  "max_abs_dp_calibrated_vs_original": 5.39110477593141e-06,
+  "tolerances": {
+    "threshold": 0.0001,
+    "stage_count": 5,
+    "primary_brier": 0.0001
+  },
+  "passed": true
+}

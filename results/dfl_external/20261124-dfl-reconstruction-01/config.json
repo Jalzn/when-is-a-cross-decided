@@ -1,0 +1,27 @@
+{
+  "run_id": "20261124-dfl-reconstruction-01",
+  "protocol": "experiments/18-measured-ball/PROTOCOL.md",
+  "data_dir": "data/external/dfl-idsse/figshare-28196177-v1",
+  "derived": "derived-20261124-01",
+  "source": {"doi": "10.6084/m9.figshare.28196177", "version": 1, "license": "CC-BY 4.0",
+             "download_manifest": "experiments/18-measured-ball/runs/20261124-dfl-inventory-01/download_manifest.csv"},
+  "fps": 25.0,
+  "cuts_frames": [5, 10, 15],
+  "detection": {"dv_min": 3.0, "player_radius": 2.0, "z_max_contact": 3.0, "nms_frames": 3},
+  "populations": {"zmax_min": 2.0, "z0_max": 0.5},
+  "event_match_seconds": 5.0,
+  "line_tolerance_m": 0.0105,
+  "drag": {"rho": 1.2, "area": 0.038, "mass": 0.43, "cd": 0.25, "cd_sensitivity": [0.15, 0.35]},
+  "ray": {"s_min": 3.0, "s_max": 70.0, "default_perp": 30.0, "default_s": 0.0},
+  "models": {
+    "lr": {"C": 1.0, "max_iter": 2000},
+    "hgb": {"max_depth": 3, "learning_rate": 0.05, "max_iter": 200, "l2_regularization": 1.0, "random_state": 0}
+  },
+  "bootstrap": {"draws": 2000, "seed": 20261124},
+  "primary": {"population": "P1", "features": "S2", "estimator": "hgb", "cut": 15, "contrast": "line-real"},
+  "gates": {"frames_total": 1002644,
+            "frames_by_match": {"DFL-MAT-J03WMX": 145967, "DFL-MAT-J03WN1": 141561, "DFL-MAT-J03WPY": 146211,
+                                "DFL-MAT-J03WOH": 137214, "DFL-MAT-J03WQQ": 142345, "DFL-MAT-J03WOY": 142536,
+                                "DFL-MAT-J03WR9": 146810},
+            "detection_min_share": 0.70, "label_min_agreement": 0.75, "p2_min_for_models": 200}
+}

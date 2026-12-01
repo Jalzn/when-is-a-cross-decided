@@ -1,0 +1,420 @@
+{
+  "P": {
+    "target_summary": {
+      "n_total": 6864,
+      "n_train": 2877,
+      "n_test": 3987,
+      "y_success_rate_train": 0.3583594021550226,
+      "y_success_rate_test": 0.3797341359418109,
+      "y_shot_rate_train": 0.30761209593326383,
+      "y_shot_rate_test": 0.326561324303988,
+      "y_shot_count_test": 1302,
+      "bank_row_link_verified": true
+    },
+    "part_a_perturbation_p0p6": {
+      "post_attack_only": {
+        "allowed_value_channels": [
+          7,
+          12,
+          17,
+          22,
+          27
+        ],
+        "allowed_mask_channels": [
+          39,
+          44,
+          49,
+          54,
+          59
+        ],
+        "k_le_0_max_abs_diff": 0.0,
+        "blocked_perturbation_tensor_max_abs_diff": 0.0,
+        "blocked_perturbation_seq_tab_max_abs_diff": 0.0,
+        "blocked_perturbation_D_max_abs_diff": 0.0,
+        "blocked_perturbation_D_obs_mismatch": 0,
+        "positive_control_allowed_perturbation_max_abs_diff": 9281.888116072505,
+        "passed": true
+      },
+      "post_defense_only": {
+        "allowed_value_channels": [
+          8,
+          13,
+          18,
+          23,
+          28
+        ],
+        "allowed_mask_channels": [
+          40,
+          45,
+          50,
+          55,
+          60
+        ],
+        "k_le_0_max_abs_diff": 0.0,
+        "blocked_perturbation_tensor_max_abs_diff": 0.0,
+        "blocked_perturbation_seq_tab_max_abs_diff": 0.0,
+        "blocked_perturbation_D_max_abs_diff": 0.0,
+        "blocked_perturbation_D_obs_mismatch": 0,
+        "positive_control_allowed_perturbation_max_abs_diff": 8986.521612414774,
+        "passed": true
+      },
+      "post_pitch_control_only": {
+        "allowed_value_channels": [
+          11,
+          16,
+          21,
+          26,
+          31
+        ],
+        "allowed_mask_channels": [
+          43,
+          48,
+          53,
+          58,
+          63
+        ],
+        "k_le_0_max_abs_diff": 0.0,
+        "blocked_perturbation_tensor_max_abs_diff": 0.0,
+        "blocked_perturbation_seq_tab_max_abs_diff": 0.0,
+        "blocked_perturbation_D_max_abs_diff": 0.0,
+        "blocked_perturbation_D_obs_mismatch": 0,
+        "positive_control_allowed_perturbation_max_abs_diff": 9861.101003996211,
+        "passed": true
+      },
+      "post_attack_and_defense": {
+        "allowed_value_channels": [
+          7,
+          8,
+          12,
+          13,
+          17,
+          18,
+          22,
+          23,
+          27,
+          28
+        ],
+        "allowed_mask_channels": [
+          39,
+          40,
+          44,
+          45,
+          49,
+          50,
+          54,
+          55,
+          59,
+          60
+        ],
+        "k_le_0_max_abs_diff": 0.0,
+        "blocked_perturbation_tensor_max_abs_diff": 0.0,
+        "blocked_perturbation_seq_tab_max_abs_diff": 0.0,
+        "blocked_perturbation_D_max_abs_diff": 0.0,
+        "blocked_perturbation_D_obs_mismatch": 0,
+        "positive_control_allowed_perturbation_max_abs_diff": 9368.93921766659,
+        "passed": true
+      },
+      "strike_frozen": {
+        "allowed_value_channels": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "allowed_mask_channels": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63
+        ],
+        "k_le_0_max_abs_diff": 0.0,
+        "blocked_perturbation_tensor_max_abs_diff": 0.0,
+        "blocked_perturbation_seq_tab_max_abs_diff": 0.0,
+        "blocked_perturbation_D_max_abs_diff": 0.0,
+        "blocked_perturbation_D_obs_mismatch": 0,
+        "positive_control_allowed_perturbation_max_abs_diff": 9852.165160720348,
+        "passed": true
+      }
+    },
+    "part_b_construction": {
+      "p0p2": {
+        "rows": 6864,
+        "rows_changed": 6727,
+        "speed_invariance_max_abs_diff": 4.973799150320701e-14,
+        "speed_invariance_input_max_change_m": 39.29070999163004,
+        "two_routes_max_abs_diff": 7.105427357601002e-15,
+        "speed_minus_v0_max_abs": 1.7763568394002505e-14,
+        "off_direction_max_abs_m": 3.9968028886505635e-15,
+        "other_channels_max_abs_diff": 0.0,
+        "strike_frozen_unchanged_by_post_perturbation": true,
+        "positive_control_ref_changes": true
+      },
+      "p0p6": {
+        "rows": 6864,
+        "rows_changed": 6820,
+        "speed_invariance_max_abs_diff": 1.7053025658242404e-13,
+        "speed_invariance_input_max_change_m": 50.24603524375548,
+        "two_routes_max_abs_diff": 7.105427357601002e-15,
+        "speed_minus_v0_max_abs": 1.7763568394002505e-14,
+        "off_direction_max_abs_m": 4.440892098500626e-15,
+        "other_channels_max_abs_diff": 0.0,
+        "strike_frozen_unchanged_by_post_perturbation": true,
+        "positive_control_ref_changes": true
+      }
+    },
+    "all_arms_identical_at_p0p0": true,
+    "passed": true,
+    "tensor_vs_g_bank_row_max_abs_diff": {
+      "p0p0": 0.0,
+      "p0p2": 0.0,
+      "p0p6": 0.0
+    }
+  },
+  "G": {
+    "target_summary": {
+      "n_total": 10147,
+      "y_success_rate": 0.3706514240662265,
+      "y_shot_rate": 0.3158569035182813,
+      "y_shot_count": 3205,
+      "y_shot_when_y_success_0": 488,
+      "y_shot_when_y_success_1": 2717
+    },
+    "part_a_perturbation_p0p6": {
+      "post_attack_only": {
+        "allowed_value_channels": [
+          7,
+          12,
+          17,
+          22,
+          27
+        ],
+        "allowed_mask_channels": [
+          39,
+          44,
+          49,
+          54,
+          59
+        ],
+        "k_le_0_max_abs_diff": 0.0,
+        "blocked_perturbation_tensor_max_abs_diff": 0.0,
+        "blocked_perturbation_seq_tab_max_abs_diff": 0.0,
+        "blocked_perturbation_D_max_abs_diff": 0.0,
+        "blocked_perturbation_D_obs_mismatch": 0,
+        "positive_control_allowed_perturbation_max_abs_diff": 9362.870189980218,
+        "passed": true
+      },
+      "post_defense_only": {
+        "allowed_value_channels": [
+          8,
+          13,
+          18,
+          23,
+          28
+        ],
+        "allowed_mask_channels": [
+          40,
+          45,
+          50,
+          55,
+          60
+        ],
+        "k_le_0_max_abs_diff": 0.0,
+        "blocked_perturbation_tensor_max_abs_diff": 0.0,
+        "blocked_perturbation_seq_tab_max_abs_diff": 0.0,
+        "blocked_perturbation_D_max_abs_diff": 0.0,
+        "blocked_perturbation_D_obs_mismatch": 0,
+        "positive_control_allowed_perturbation_max_abs_diff": 9637.091757830327,
+        "passed": true
+      },
+      "post_pitch_control_only": {
+        "allowed_value_channels": [
+          11,
+          16,
+          21,
+          26,
+          31
+        ],
+        "allowed_mask_channels": [
+          43,
+          48,
+          53,
+          58,
+          63
+        ],
+        "k_le_0_max_abs_diff": 0.0,
+        "blocked_perturbation_tensor_max_abs_diff": 0.0,
+        "blocked_perturbation_seq_tab_max_abs_diff": 0.0,
+        "blocked_perturbation_D_max_abs_diff": 0.0,
+        "blocked_perturbation_D_obs_mismatch": 0,
+        "positive_control_allowed_perturbation_max_abs_diff": 9725.675559904908,
+        "passed": true
+      },
+      "post_attack_and_defense": {
+        "allowed_value_channels": [
+          7,
+          8,
+          12,
+          13,
+          17,
+          18,
+          22,
+          23,
+          27,
+          28
+        ],
+        "allowed_mask_channels": [
+          39,
+          40,
+          44,
+          45,
+          49,
+          50,
+          54,
+          55,
+          59,
+          60
+        ],
+        "k_le_0_max_abs_diff": 0.0,
+        "blocked_perturbation_tensor_max_abs_diff": 0.0,
+        "blocked_perturbation_seq_tab_max_abs_diff": 0.0,
+        "blocked_perturbation_D_max_abs_diff": 0.0,
+        "blocked_perturbation_D_obs_mismatch": 0,
+        "positive_control_allowed_perturbation_max_abs_diff": 9373.295041137895,
+        "passed": true
+      },
+      "strike_frozen": {
+        "allowed_value_channels": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "allowed_mask_channels": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63
+        ],
+        "k_le_0_max_abs_diff": 0.0,
+        "blocked_perturbation_tensor_max_abs_diff": 0.0,
+        "blocked_perturbation_seq_tab_max_abs_diff": 0.0,
+        "blocked_perturbation_D_max_abs_diff": 0.0,
+        "blocked_perturbation_D_obs_mismatch": 0,
+        "positive_control_allowed_perturbation_max_abs_diff": 10056.691961900877,
+        "passed": true
+      }
+    },
+    "part_b_construction": {
+      "p0p2": {
+        "rows": 10147,
+        "rows_changed": 9968,
+        "speed_invariance_max_abs_diff": 3.552713678800501e-14,
+        "speed_invariance_input_max_change_m": 29.97298074856337,
+        "two_routes_max_abs_diff": 7.105427357601002e-15,
+        "speed_minus_v0_max_abs": 1.7763568394002505e-14,
+        "off_direction_max_abs_m": 3.9968028886505635e-15,
+        "other_channels_max_abs_diff": 0.0,
+        "strike_frozen_unchanged_by_post_perturbation": true,
+        "positive_control_ref_changes": true
+      },
+      "p0p6": {
+        "rows": 10147,
+        "rows_changed": 10098,
+        "speed_invariance_max_abs_diff": 9.947598300641403e-14,
+        "speed_invariance_input_max_change_m": 44.74680634991092,
+        "two_routes_max_abs_diff": 7.105427357601002e-15,
+        "speed_minus_v0_max_abs": 1.7763568394002505e-14,
+        "off_direction_max_abs_m": 4.440892098500626e-15,
+        "other_channels_max_abs_diff": 0.0,
+        "strike_frozen_unchanged_by_post_perturbation": true,
+        "positive_control_ref_changes": true
+      }
+    },
+    "all_arms_identical_at_p0p0": true,
+    "passed": true
+  }
+}

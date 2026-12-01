@@ -1,0 +1,69 @@
+{
+  "matches": {
+    "DFL-MAT-J03WMX": {
+      "flights_detected": 3069,
+      "frames": {
+        "firstHalf": 70708,
+        "secondHalf": 75259
+      }
+    },
+    "DFL-MAT-J03WN1": {
+      "flights_detected": 2246,
+      "frames": {
+        "firstHalf": 69288,
+        "secondHalf": 72273
+      }
+    },
+    "DFL-MAT-J03WOH": {
+      "flights_detected": 1759,
+      "frames": {
+        "firstHalf": 69424,
+        "secondHalf": 67790
+      }
+    },
+    "DFL-MAT-J03WOY": {
+      "flights_detected": 1906,
+      "frames": {
+        "firstHalf": 69111,
+        "secondHalf": 73425
+      }
+    },
+    "DFL-MAT-J03WPY": {
+      "flights_detected": 2127,
+      "frames": {
+        "firstHalf": 69131,
+        "secondHalf": 77080
+      }
+    },
+    "DFL-MAT-J03WQQ": {
+      "flights_detected": 2191,
+      "frames": {
+        "firstHalf": 69204,
+        "secondHalf": 73141
+      }
+    },
+    "DFL-MAT-J03WR9": {
+      "flights_detected": 2034,
+      "frames": {
+        "firstHalf": 68354,
+        "secondHalf": 78456
+      }
+    }
+  },
+  "flights_total": 15332,
+  "open_beyond_0.6s": 12245,
+  "P1": 958,
+  "P2": 123,
+  "P3": 2030,
+  "P1_by_match": {
+    "DFL-MAT-J03WMX": 131,
+    "DFL-MAT-J03WN1": 146,
+    "DFL-MAT-J03WOH": 147,
+    "DFL-MAT-J03WOY": 131,
+    "DFL-MAT-J03WPY": 131,
+    "DFL-MAT-J03WQQ": 127,
+    "DFL-MAT-J03WR9": 145
+  },
+  "play_events": 6062,
+  "play_events_matched": 5489
+}

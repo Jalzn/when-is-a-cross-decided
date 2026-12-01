@@ -1,0 +1,41 @@
+{
+  "n_primary": 10147,
+  "n_matches": 1037,
+  "each_match_in_single_outer_fold": true,
+  "n_tasks": 56,
+  "oof_unique_full_coverage_all_tasks": true,
+  "probabilities_finite_in_01_all_tasks": true,
+  "identical_sample_and_labels_all_tasks": true,
+  "outer_fold_and_match_match_design_all_tasks": true,
+  "all_fits_on_cpu": true,
+  "n_fit_warnings": 0,
+  "fold_test_sizes_sum_to_n": true,
+  "outer_train_test_match_overlap": 0,
+  "strikefrozen_vs_unionref_cuts_le_0_max_abs_dp": {
+    "logreg_m1p8": 0.0,
+    "logreg_m1p0": 0.0,
+    "logreg_m0p2": 0.0,
+    "logreg_p0p0": 0.0,
+    "xgboost_m1p8": 0.0,
+    "xgboost_m1p0": 0.0,
+    "xgboost_m0p2": 0.0,
+    "xgboost_p0p0": 0.0
+  },
+  "refit_determinism_cuts_le_0_exact": true,
+  "leak_tests_pass": true,
+  "replication_gate_passed": true,
+  "statistics_checks": {
+    "pool_key": "a73782db1fbf91c3",
+    "n_matches": 1037,
+    "n_draws": 1000,
+    "reference_predictions_recomputed_ci_max_abs_diff_vs_reference_model_metrics": 8.326672684688674e-17,
+    "weighted_auc_vs_roc_auc_score_cluster_weights_max_abs_diff": 0.0,
+    "weighted_auc_vs_roc_auc_score_with_ties_abs_diff": 0.0,
+    "unit_weight_point_vs_sklearn_max_abs_diff": 1.1102230246251565e-16,
+    "refit_logreg_ref_views_metrics_max_abs_diff_vs_reference_model_metrics": 7.078099668600402e-07,
+    "refit_xgboost_ref_views_metrics_max_abs_diff_vs_reference_model_metrics": 0.005887805490911835
+  },
+  "n_paired_contrasts": 110,
+  "all_paired_bootstraps_valid": true,
+  "all_ok": true
+}

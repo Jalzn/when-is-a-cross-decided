@@ -1,0 +1,13 @@
+front,family,view,cut,arm,source,max_dp_raw,max_dp_calibrated,within_1e5,within_1e4,auc_this_run,auc_reference,delta_auc,passed
+P,lr,sequence_tabular,p0p0,ref,20261124-ball-arms-all-01,0.0,0.0,True,True,0.581166425666685,0.581166425666685,0.0,True
+P,lr,sequence_tabular,p0p6,strike_frozen,20261124-ball-arms-all-01,0.0,0.0,True,True,0.6175073889152116,0.6175073889152116,0.0,True
+P,lr,sequence_tabular,p0p6,ref,20261124-ball-arms-all-01,0.0,0.0,True,True,0.6658191159369272,0.6658191159369272,0.0,True
+P,tabicl,D,p0p0,ref,20261124-ball-arms-all-01,0.0,0.0,True,True,0.5977317245538474,0.5977317245538474,0.0,True
+P,tabicl,D,p0p6,strike_frozen,20261124-ball-arms-all-01,0.0,0.0,True,True,0.6357378311924664,0.6357378311924664,0.0,True
+P,tabicl,D,p0p6,ref,20261124-ball-arms-all-01,0.0,0.0,True,True,0.7649617186619454,0.7649617186619454,0.0,True
+G,lr,sequence_tabular,p0p0,ref,20261124-ball-arms-all-01,0.0,0.0,True,True,0.6122649893957576,0.6122649893957576,0.0,True
+G,lr,sequence_tabular,p0p6,strike_frozen,20261124-ball-arms-all-01,0.0,0.0,True,True,0.6650285584667271,0.6650285584667271,0.0,True
+G,lr,sequence_tabular,p0p6,ref,20261124-ball-arms-all-01,0.0,0.0,True,True,0.7170841093914475,0.7170841093914475,0.0,True
+G,tabicl,D,p0p0,ref,20261124-ball-arms-all-01,0.0,0.0,True,True,0.6135313446982077,0.6135313446982077,0.0,True
+G,tabicl,D,p0p6,strike_frozen,20261124-ball-arms-all-01,9.5367431640625e-07,9.074223008553872e-07,True,True,0.6598251559492718,0.6598251767672121,-2.08179402605424e-08,True
+G,tabicl,D,p0p6,ref,20261124-ball-arms-all-01,0.0,0.0,True,True,0.7854277832732512,0.7854277832732512,0.0,True

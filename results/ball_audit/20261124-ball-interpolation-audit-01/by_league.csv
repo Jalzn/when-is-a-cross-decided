@@ -1,0 +1,7 @@
+league,season,n,full_linear,linear_through_0p6
+brasileirao,2023,2152,0.9085,0.9916
+bundesliga,2025-2026,262,0.8969,1.0
+champions-league,2023-2024,878,0.926,0.9863
+premier-league,2023-2024,2961,0.9075,0.9882
+premier-league,2024-2025,4011,0.916,0.993
+unknown,2024-2025,10,0.9,1.0

@@ -1,0 +1,29 @@
+{
+  "addendum_sha256": "46466ae9ef8db121e2cbd204b38d7e994a3e4c32084ef314578886a7b306bc42",
+  "predictions_sha256": "893f95c1a0a5fd177131bbd02c7faa32877279efe388c49d9a77797148f17266",
+  "construction_checks_passed": true,
+  "gates": {
+    "lr_blocking_max_dp": 1.3133519288499595e-05,
+    "reported_max_abs_delta_auc": 5.341706280637126e-07,
+    "blocked_families": []
+  },
+  "weighted_auc_shortcut_max_abs_diff": 1.1102230246251565e-16,
+  "combos_read": 18,
+  "reading_counts": {
+    "parte de cada": 18
+  },
+  "direction_positive": 18,
+  "direction_excludes_zero_positive": 18,
+  "speed_positive": 18,
+  "speed_excludes_zero_positive": 18,
+  "order_strike_frozen_lt_line_dir_lt_line_xy": 18,
+  "clean_gain_excludes_zero_positive": 17,
+  "bootstrap_draws": {
+    "P": 1000,
+    "G": 1000
+  },
+  "n": {
+    "P": 3987,
+    "G": 10147
+  }
+}

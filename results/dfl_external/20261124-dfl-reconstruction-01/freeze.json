@@ -1,0 +1,15 @@
+{
+  "frozen_at_utc": "2026-11-25T01:37:45+00:00",
+  "note": "Hashes registrados antes de gates.py e analyze.py. O c\u00f3digo de analyze.py foi testado antes numa c\u00f3pia com r\u00f3tulos embaralhados.",
+  "sha256": {
+    "experiments/18-measured-ball/PROTOCOL.md": "e54e588413ea525e271583c4978359f300d3230eeee7b64614b7c3ac512feca7",
+    "experiments/18-measured-ball/runs/20261124-dfl-reconstruction-01/config.json": "62b94853c74db42a9f7311962b8dcb137084d087774a569274d2714f02e2fcc2",
+    "experiments/18-measured-ball/runs/20261124-dfl-reconstruction-01/flights.py": "f5d8c0fa3649802eaa4151f5d52687ddeedbe20641e0618426fe4761a9600d3a",
+    "experiments/18-measured-ball/runs/20261124-dfl-reconstruction-01/gates.py": "56872b4dbc728801c43130361717c4152465467b1379fa7fe2c611a2d936c97d",
+    "experiments/18-measured-ball/runs/20261124-dfl-reconstruction-01/analyze.py": "b67e1c1a5c1eed8112ff1e5b1e75ec9b6a7a9c98e0be898e6e89694b8531a1b4",
+    "experiments/18-measured-ball/runs/20261124-dfl-reconstruction-01/flights.parquet": "b9241798950ec10733898b5ea4a56f316e83816c73d2f70b7b58c3c25153201f",
+    "experiments/18-measured-ball/runs/20261124-dfl-reconstruction-01/cut_players.npz": "aa9ecf624834bb0c1a212deeb2860afbb5a0b3ee5608f82ccc261f6c656222ad",
+    "experiments/18-measured-ball/runs/20261124-dfl-reconstruction-01/events_play.parquet": "a1f203fe89723a59f3762c0f8e0159378f9f7cc24612d5b95c8300e06741b378",
+    "experiments/18-measured-ball/runs/20261124-dfl-reconstruction-01/flights_summary.json": "4210290db55d2807ce7f31a1b4f94ce6afcb69275d40aeb0de2c5bf862b09785"
+  }
+}

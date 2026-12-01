@@ -1,0 +1,8 @@
+{
+  "frozen_at_utc": "2026-11-25T03:22:41+00:00",
+  "note": "Hashes registrados antes da primeira execu\u00e7\u00e3o de study.py.",
+  "sha256": {
+    "experiments/15-temporal-models/BALLFREE_PROTOCOL_ADENDO04.md": "445df399c581d67fc1003421b8fcbfd1a4e329ed803a5998105b470514c847d1",
+    "experiments/15-temporal-models/runs/20261125-early-rule-ballfree-01/study.py": "d7fbfa11ecdcec89748e9476cdaa3e9bde5e457986e2b2ef8f960ce723d1e974"
+  }
+}

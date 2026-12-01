@@ -1,0 +1,587 @@
+{
+  "n_test": 3987,
+  "test_matches": 374,
+  "n_train": 2877,
+  "train_matches": 293,
+  "train_test_match_overlap": 0,
+  "bootstrap_seed": 20261101,
+  "draws": 1000,
+  "coverage_complete": true,
+  "max_abs_unit_weight_vs_sklearn": 2.220446049250313e-16,
+  "train_prevalence": 0.3583594021550226,
+  "ref_vs_reference": {
+    "metrics_max_abs": {
+      "d_value": 1.2553009757554356e-05,
+      "d_low": 5.194762264026931e-05,
+      "d_high": 1.4398532034443079e-05
+    },
+    "metrics_auc_max_abs": {
+      "d_value": 1.2553009757554356e-05,
+      "d_low": 5.194762264026931e-05,
+      "d_high": 1.4398532034443079e-05
+    },
+    "contrasts_max_abs": {
+      "d_value": 1.335426569968462e-06,
+      "d_low": 2.930618629094512e-06,
+      "d_high": 3.5104032719834866e-06
+    },
+    "contrasts_auc_max_abs": {
+      "d_value": 1.335426569968462e-06,
+      "d_low": 2.930618629094512e-06,
+      "d_high": 3.5104032719834866e-06
+    },
+    "by_view_metrics_max_abs": {
+      "constant": 9.547918011776346e-15,
+      "sequence_tabular": 1.3579443880473718e-06,
+      "summary_matched": 8.597427301193505e-07,
+      "visibility_time": 5.194762264026931e-05
+    }
+  },
+  "train_oof": [
+    {
+      "file": "players_m0p2_sequence_tabular.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "players_m0p2_summary_matched.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "players_m0p2_visibility_time.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "players_p0p0_sequence_tabular.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "players_p0p0_summary_matched.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "players_p0p0_visibility_time.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "players_p0p2_sequence_tabular.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "players_p0p2_summary_matched.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "players_p0p2_visibility_time.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "players_p0p6_sequence_tabular.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "players_p0p6_summary_matched.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "players_p0p6_visibility_time.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "ref_m0p2_sequence_tabular.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "ref_m0p2_summary_matched.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "ref_m0p2_visibility_time.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "ref_p0p0_sequence_tabular.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "ref_p0p0_summary_matched.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "ref_p0p0_visibility_time.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "ref_p0p2_sequence_tabular.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "ref_p0p2_summary_matched.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "ref_p0p2_visibility_time.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "ref_p0p6_sequence_tabular.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "ref_p0p6_summary_matched.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "ref_p0p6_visibility_time.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "strike_frozen_p0p2_sequence_tabular.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "strike_frozen_p0p2_summary_matched.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "strike_frozen_p0p2_visibility_time.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "strike_frozen_p0p6_sequence_tabular.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "strike_frozen_p0p6_summary_matched.parquet",
+      "n": 2877,
+      "complete": true
+    },
+    {
+      "file": "strike_frozen_p0p6_visibility_time.parquet",
+      "n": 2877,
+      "complete": true
+    }
+  ],
+  "train_oof_complete": true,
+  "same_sample_all_sets": true,
+  "strike_frozen_le0_reuses_ref": true,
+  "metrics_finite": true,
+  "contrasts_finite": true,
+  "coverage": [
+    {
+      "arm": "ref",
+      "view": "summary_matched",
+      "cut": "m0p2",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "ref",
+      "view": "sequence_tabular",
+      "cut": "m0p2",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "ref",
+      "view": "visibility_time",
+      "cut": "m0p2",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "players",
+      "view": "summary_matched",
+      "cut": "m0p2",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "players",
+      "view": "sequence_tabular",
+      "cut": "m0p2",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "players",
+      "view": "visibility_time",
+      "cut": "m0p2",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "strike_frozen",
+      "view": "summary_matched",
+      "cut": "m0p2",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "strike_frozen",
+      "view": "sequence_tabular",
+      "cut": "m0p2",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "strike_frozen",
+      "view": "visibility_time",
+      "cut": "m0p2",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "constant",
+      "view": "train_prevalence",
+      "cut": "m0p2",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "ref",
+      "view": "summary_matched",
+      "cut": "p0p0",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "ref",
+      "view": "sequence_tabular",
+      "cut": "p0p0",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "ref",
+      "view": "visibility_time",
+      "cut": "p0p0",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "players",
+      "view": "summary_matched",
+      "cut": "p0p0",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "players",
+      "view": "sequence_tabular",
+      "cut": "p0p0",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "players",
+      "view": "visibility_time",
+      "cut": "p0p0",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "strike_frozen",
+      "view": "summary_matched",
+      "cut": "p0p0",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "strike_frozen",
+      "view": "sequence_tabular",
+      "cut": "p0p0",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "strike_frozen",
+      "view": "visibility_time",
+      "cut": "p0p0",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "constant",
+      "view": "train_prevalence",
+      "cut": "p0p0",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "ref",
+      "view": "summary_matched",
+      "cut": "p0p2",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "ref",
+      "view": "sequence_tabular",
+      "cut": "p0p2",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "ref",
+      "view": "visibility_time",
+      "cut": "p0p2",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "players",
+      "view": "summary_matched",
+      "cut": "p0p2",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "players",
+      "view": "sequence_tabular",
+      "cut": "p0p2",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "players",
+      "view": "visibility_time",
+      "cut": "p0p2",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "strike_frozen",
+      "view": "summary_matched",
+      "cut": "p0p2",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "strike_frozen",
+      "view": "sequence_tabular",
+      "cut": "p0p2",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "strike_frozen",
+      "view": "visibility_time",
+      "cut": "p0p2",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "constant",
+      "view": "train_prevalence",
+      "cut": "p0p2",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "ref",
+      "view": "summary_matched",
+      "cut": "p0p6",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "ref",
+      "view": "sequence_tabular",
+      "cut": "p0p6",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "ref",
+      "view": "visibility_time",
+      "cut": "p0p6",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "players",
+      "view": "summary_matched",
+      "cut": "p0p6",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "players",
+      "view": "sequence_tabular",
+      "cut": "p0p6",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "players",
+      "view": "visibility_time",
+      "cut": "p0p6",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "strike_frozen",
+      "view": "summary_matched",
+      "cut": "p0p6",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "strike_frozen",
+      "view": "sequence_tabular",
+      "cut": "p0p6",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "strike_frozen",
+      "view": "visibility_time",
+      "cut": "p0p6",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    },
+    {
+      "arm": "constant",
+      "view": "train_prevalence",
+      "cut": "p0p6",
+      "n": 3987,
+      "matches": 374,
+      "finite": true,
+      "in_unit": true
+    }
+  ],
+  "passed": true,
+  "replication_gate_passed": true,
+  "replication_gate_criterion": "emendado: experiments/15-temporal-models/BALLFREE_PROTOCOL_ADENDO01.md (adendo 01); OOF de treino de visibility_time relatados fora da porta",
+  "replication_gate_passed_strict": false,
+  "replication_gate_strict_failures": [
+    {
+      "cut": "p0p2",
+      "view": "visibility_time",
+      "abs_dauc_train_oof_raw": 0.0002046525215607664,
+      "abs_dauc_train_oof_calibrated": 0.0002046525215607664
+    },
+    {
+      "cut": "p0p6",
+      "view": "visibility_time",
+      "max_abs_dp_train_oof_raw": 0.00016973526351815593,
+      "abs_dauc_train_oof_raw": 0.00027348302303564775
+    }
+  ],
+  "replication_gate_passed_amended": true,
+  "leak_tests_passed": true,
+  "arms_fits": 144,
+  "gate_fits": 96,
+  "reference_dir_unchanged_gate": true,
+  "reference_dir_unchanged_arms": true,
+  "reference_pycache_present": false,
+  "reference_git_status_ignored": "",
+  "players_visibility_time_degenerate": "matriz constante (1 linha distinta) nos 4 cortes; predição externa constante = 0,35836; AUC 0,5 por construção",
+  "incident": "na primeira execução (11:14:05) o importlib gravou __pycache__ com 3 .pyc em runs/20261101-pl-four-cut-01/; removido às 11:20; sys.dont_write_bytecode adicionado; execuções seguintes sem escrita na referência"
+}

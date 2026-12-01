@@ -1,0 +1,46 @@
+{
+  "gate1_conversion": {
+    "pass": true,
+    "frames_total": 1002644,
+    "frames_by_match": {
+      "DFL-MAT-J03WMX": 145967,
+      "DFL-MAT-J03WN1": 141561,
+      "DFL-MAT-J03WOH": 137214,
+      "DFL-MAT-J03WOY": 142536,
+      "DFL-MAT-J03WPY": 146211,
+      "DFL-MAT-J03WQQ": 142345,
+      "DFL-MAT-J03WR9": 146810
+    }
+  },
+  "gate2_detection": {
+    "pass": true,
+    "high_play_events": 2000,
+    "share_with_flight": 0.7965,
+    "share_with_P3_flight": 0.4625,
+    "all_play_events": 6062,
+    "all_play_share_with_flight": 0.9055,
+    "offset_seconds_abs_quantiles": {
+      "0.5": 0.68,
+      "0.9": 2.12,
+      "0.99": 3.96
+    }
+  },
+  "gate3_label": {
+    "pass": true,
+    "informative_only": true,
+    "matched_flights": 5469,
+    "agreement": 0.9058,
+    "matched_flights_open_beyond_0.6s": 5042,
+    "agreement_open_beyond_0.6s": 0.9106,
+    "crosstab": {
+      "0": {
+        "successfullyCompleted": 113,
+        "unsuccessful": 719
+      },
+      "1": {
+        "successfullyCompleted": 4235,
+        "unsuccessful": 402
+      }
+    }
+  }
+}

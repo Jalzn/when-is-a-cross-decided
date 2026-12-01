@@ -1,0 +1,682 @@
+{
+  "package": "ssac27-final",
+  "file_count": 134,
+  "total_bytes": 73397996,
+  "total_mb": 70.0,
+  "max_file": {
+    "path": "data/instant_sums_anon.parquet",
+    "mb": 41.71
+  },
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 84,
+      "sha256": "011177c5b350b10a661b42d32b232d1f0892e5cec000ced4045adb4a209b8779"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 2077,
+      "sha256": "9c08b97c372e7696532d647aa55c0eaf9f610ba90aab620bd14583f66f8c62a2"
+    },
+    {
+      "path": "README.md",
+      "bytes": 17485,
+      "sha256": "8c8424a70936dc18eb9dde0158baa5ba27405ae391c9d26e7348fcf7e2b95fbd"
+    },
+    {
+      "path": "data/crosses_features_anon.parquet",
+      "bytes": 4960969,
+      "sha256": "8b1aef2007eb1d880e20ea3b83099b581995333cd8655ee30a0e84d4c5c55519"
+    },
+    {
+      "path": "data/instant_sums_anon.parquet",
+      "bytes": 43735843,
+      "sha256": "7d58f05c8e25239a8c8dc297b71e55527b9c641a3978ce06c74d23edc3d6caec"
+    },
+    {
+      "path": "data/predictions/ball_arms_all_p0p0_p0p6_anon.parquet",
+      "bytes": 6721158,
+      "sha256": "450eab80177d2c918ef4c4c401d0f639ef69c3a232464a14d0aad40d96d2ef3a"
+    },
+    {
+      "path": "data/predictions/ball_direction_pl_test_anon.parquet",
+      "bytes": 1133662,
+      "sha256": "57059985555d56e4947713d485d63cda0a80aaf1cc71695a0f9e1be30872e01f"
+    },
+    {
+      "path": "data/predictions/ballfree_global_logreg_oof_anon.parquet",
+      "bytes": 4494000,
+      "sha256": "5f6eea095e77259d11beb471b6b9f8b721d2a1790c553afca95dfd414e8c0bc7"
+    },
+    {
+      "path": "data/predictions/ballfree_pl_test_anon.parquet",
+      "bytes": 1828761,
+      "sha256": "79966eaa3d39549f2ce22cf6270ec3698f0f128072518941dfd11ab9c2b78d11"
+    },
+    {
+      "path": "data/predictions/dfl_flights.parquet",
+      "bytes": 2060550,
+      "sha256": "b9241798950ec10733898b5ea4a56f316e83816c73d2f70b7b58c3c25153201f"
+    },
+    {
+      "path": "data/predictions/dfl_oof_predictions.parquet",
+      "bytes": 1198207,
+      "sha256": "726821e2e2e381b800275b184a7a26519eeaf4ce3e911f7b7a84163bee630aaa"
+    },
+    {
+      "path": "data/predictions/early_rule_pl_test_anon.parquet",
+      "bytes": 882384,
+      "sha256": "e8b3ecf6404201d04f433bc9ef443e9776ad65ca8296b1fef14ac8021d346096"
+    },
+    {
+      "path": "data/predictions/strike_decision_pl_anon.parquet",
+      "bytes": 207471,
+      "sha256": "b156b1cba3b69a0258299ba77530421a61fe4a71ca76e4828159c21f6f1001c4"
+    },
+    {
+      "path": "data/predictions/strike_multileague_situations_anon.parquet",
+      "bytes": 548885,
+      "sha256": "3ea5c641380c58ca7d9ca56a24bbd49e564aee1c58526a6b8a79b137a2107be8"
+    },
+    {
+      "path": "data/predictions/tactical_and_shot_oof_anon.parquet",
+      "bytes": 2749985,
+      "sha256": "e91792de73452b0755fe6894e0000218c9b211d42fd42e07e0c26a2d67ec1e04"
+    },
+    {
+      "path": "figures/fig1_timeline.png",
+      "bytes": 146764,
+      "sha256": "f0cd8be7b4ca2074ccfd1e39140be7aeb863c0e54e7f273d33bb6f592080934a"
+    },
+    {
+      "path": "figures/fig2_multifeed_audit.png",
+      "bytes": 234737,
+      "sha256": "54634f07b86b8b0ffaf5684344139ef4db684ab2a255a744f02daff2153e0c7a"
+    },
+    {
+      "path": "protocols/BALLFREE_PROTOCOL.md",
+      "bytes": 8422,
+      "sha256": "0950fbe66f61fcdc2b6ac58f8e7adb3c7f0f9c6a99281c5c66df88adbf7428da"
+    },
+    {
+      "path": "protocols/BALLFREE_PROTOCOL_ADENDO01.md",
+      "bytes": 3030,
+      "sha256": "966dda564f0fa2f60195a096dbaeef912ae5d4dae1c6fbe033693ef989c78b59"
+    },
+    {
+      "path": "protocols/BALLFREE_PROTOCOL_ADENDO02.md",
+      "bytes": 5630,
+      "sha256": "7eed96e7048f970691970a69be2c1d456a4af63299aa501a6b4a54a96ca56ea7"
+    },
+    {
+      "path": "protocols/BALLFREE_PROTOCOL_ADENDO03.md",
+      "bytes": 6650,
+      "sha256": "19fa9edf9bd968fc9a79810ddd05650212dfdedb46a30aebdaeb23f453bf8b37"
+    },
+    {
+      "path": "protocols/BALLFREE_PROTOCOL_ADENDO04.md",
+      "bytes": 7685,
+      "sha256": "9ebbf77f6612e8c7ead688ef71550c21660fabb4a6668529c9d6897b2e5c2f4e"
+    },
+    {
+      "path": "protocols/BALLFREE_PROTOCOL_ADENDO05.md",
+      "bytes": 5535,
+      "sha256": "ebd4f53ab59c1f30cba6a9c85a20f370a94ee1151d35bc3a72104d9881305cf8"
+    },
+    {
+      "path": "protocols/BALLFREE_PROTOCOL_ADENDO06.md",
+      "bytes": 4650,
+      "sha256": "9d9c117d0c7dc181c5cbda5c0da1d9da92119a8f26002cee26611112fb1aed79"
+    },
+    {
+      "path": "protocols/BALLFREE_PROTOCOL_ADENDO07.md",
+      "bytes": 14294,
+      "sha256": "c70400b17c559c7ccba703860bd6d277e52f89b2f62af4006b455a2cedf19f1a"
+    },
+    {
+      "path": "protocols/DFL_MEASURED_BALL_PROTOCOL.md",
+      "bytes": 8876,
+      "sha256": "0fbd262131691e5857ba2af39eca34b3100ab98f56e8d626f433b1735ec747f1"
+    },
+    {
+      "path": "protocols/PROTOCOL_MULTIFEED.md",
+      "bytes": 4432,
+      "sha256": "ae382149fc4c7aa136c0b961c7cf9b80e12be9891738c398b08bb8dc24113e5b"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 96,
+      "sha256": "280eacf712c7a7c4dfa9cd0b4925e1a0ffa7bad8c743db8861cfb8c9da12d96e"
+    },
+    {
+      "path": "results/ball_audit/20261124-ball-interpolation-audit-01/by_end_event.csv",
+      "bytes": 111,
+      "sha256": "925eb0394cbc48657306b3e35be036019d151515254fc6073d55059565eb35ac"
+    },
+    {
+      "path": "results/ball_audit/20261124-ball-interpolation-audit-01/by_league.csv",
+      "bytes": 278,
+      "sha256": "db6f7e770cffd630d5784ea229c967d97226b29c6efda3a3baf925aead383579"
+    },
+    {
+      "path": "results/ball_audit/20261124-ball-interpolation-audit-01/summary.json",
+      "bytes": 1971,
+      "sha256": "26064df2b29bd0276d73c2590c90ebc0e30c20ea5e99630055536eafbe76c288"
+    },
+    {
+      "path": "results/ball_audit/20261124-raw-ball-check-01/aerial_segments.csv",
+      "bytes": 219388,
+      "sha256": "ce7ee6afdba78bd3369a7eeb43799eaa565b9a47e4cea395fd64270d8e006f4d"
+    },
+    {
+      "path": "results/ball_audit/20261124-raw-ball-check-01/per_cross.csv",
+      "bytes": 6113,
+      "sha256": "182b4373ccffe327f5cbcedc13155f977f9cc07aa2fc295c442dcd79114ad74d"
+    },
+    {
+      "path": "results/ball_audit/20261124-raw-ball-check-01/summary.json",
+      "bytes": 6500,
+      "sha256": "82075ddbb4ba24004024180ee597a8ec2fa9a58c160c6d94760ad053daff4994"
+    },
+    {
+      "path": "results/ball_audit/20261128-multifeed-audit-01/commercial_multitype.csv",
+      "bytes": 8797,
+      "sha256": "85cca1e3ac5e511ee3ad4cbb6299951e18de23d54e5769ee599da18382ced32b"
+    },
+    {
+      "path": "results/ball_audit/20261128-multifeed-audit-01/commercial_multitype.json",
+      "bytes": 25810,
+      "sha256": "859baab5a1d1b0dc9bd3513f4491b7021b823ad5718149286c599f299caad090"
+    },
+    {
+      "path": "results/ball_audit/20261128-multifeed-audit-01/feed_comparison.csv",
+      "bytes": 8495,
+      "sha256": "c3a4d7544e96bc638ce8d041f16bc68519d18004eaa92e8fb209bca1d34b4485"
+    },
+    {
+      "path": "results/ball_audit/20261128-multifeed-audit-01/metrica_summary.csv",
+      "bytes": 6334,
+      "sha256": "f96252e614b86923ba30dbc45101bd982abf75a279e7ecff43ce1881a9ba7fab"
+    },
+    {
+      "path": "results/ball_audit/20261128-multifeed-audit-01/metrica_summary.json",
+      "bytes": 18950,
+      "sha256": "8baaade07cddcbbcace9bf0c3bcc2e1cfd88471b1d81dc597986efd926d4edbc"
+    },
+    {
+      "path": "results/ball_audit/20261128-multifeed-audit-01/metrics.json",
+      "bytes": 108144,
+      "sha256": "f1c8deacb6ce19de7627ea18424a4946f8b9fde2653862a5b6beb7e909c1b1eb"
+    },
+    {
+      "path": "results/ball_audit/20261128-multifeed-audit-01/skillcorner_summary.csv",
+      "bytes": 7341,
+      "sha256": "f10b1a4142e0e01a37d9f1d656e0860f76393c310400dfcef5f38afaed1d5f05"
+    },
+    {
+      "path": "results/ball_audit/20261128-multifeed-audit-01/skillcorner_summary.json",
+      "bytes": 31150,
+      "sha256": "283c3424742c1711d904df1e80bb23a76fa90a62c7bce8b2e72572d4aa8df9eb"
+    },
+    {
+      "path": "results/dfl_external/20261124-dfl-reconstruction-01/config.json",
+      "bytes": 1585,
+      "sha256": "62b94853c74db42a9f7311962b8dcb137084d087774a569274d2714f02e2fcc2"
+    },
+    {
+      "path": "results/dfl_external/20261124-dfl-reconstruction-01/flights_summary.json",
+      "bytes": 1398,
+      "sha256": "4210290db55d2807ce7f31a1b4f94ce6afcb69275d40aeb0de2c5bf862b09785"
+    },
+    {
+      "path": "results/dfl_external/20261124-dfl-reconstruction-01/freeze.json",
+      "bytes": 1578,
+      "sha256": "a8c234197571a905a4b9f58df25db3a793000b5f3a467c1f420adab8b53cc950"
+    },
+    {
+      "path": "results/dfl_external/20261124-dfl-reconstruction-01/gates.json",
+      "bytes": 1064,
+      "sha256": "b17d1e1d54e4455bd41dc76da04479be765a8efedfbe3e588ae4df69d6a35a34"
+    },
+    {
+      "path": "results/dfl_external/20261124-dfl-reconstruction-01/metrics.json",
+      "bytes": 51620,
+      "sha256": "fc5e0724155e7d9814c87c6a45f7600f84a94a2ca4469dbe6598d02827ef391c"
+    },
+    {
+      "path": "results/dfl_external/20261124-dfl-reconstruction-01/posthoc.json",
+      "bytes": 5480,
+      "sha256": "fe19e5222b173236fa26ccd48a88cfdfbfdee05f88629f8f3aafeb5b0cc53e7e"
+    },
+    {
+      "path": "results/dfl_external/20261124-dfl-reconstruction-01/table_B_distance.csv",
+      "bytes": 4529,
+      "sha256": "3deabef0658f9986c90ab9a753dc22a28539b3cbe534095ec1c7b345c9f2e63c"
+    },
+    {
+      "path": "results/dfl_external/20261124-dfl-reconstruction-01/table_C_outcome.csv",
+      "bytes": 2703,
+      "sha256": "ab87f0749e0c26771504857c021f7e8cda13163921915be31f4664385d377a3d"
+    },
+    {
+      "path": "results/dfl_external/20261124-dfl-reconstruction-01/table_D_auc.csv",
+      "bytes": 3405,
+      "sha256": "0c81c19ddce7d00af88e2b4bf73d3e6f67e5833098ab96582835bdc054bf1d14"
+    },
+    {
+      "path": "results/dfl_external/20261124-dfl-reconstruction-01/table_D_contrasts.csv",
+      "bytes": 2356,
+      "sha256": "5e7e5135409a9878891200b1dc40659ff6a694ac463f401d9bf35ddb3ef510fd"
+    },
+    {
+      "path": "results/pre_strike_application/20261125-strike-decision-01/freeze.json",
+      "bytes": 435,
+      "sha256": "50307b2d1df265197c1ca52d91625ebc3bfa3325dd0202bd06f9ce92bfccb79b"
+    },
+    {
+      "path": "results/pre_strike_application/20261125-strike-decision-01/metrics.json",
+      "bytes": 8751,
+      "sha256": "c523f909ec7b4cce8f3b2bd98687c8a98a4acd73ed50376ba7fa7592bf82c43f"
+    },
+    {
+      "path": "results/pre_strike_application/20261125-strike-decision-01/teams.csv",
+      "bytes": 2791,
+      "sha256": "e5ade17250248d59330ad850950b679b6d336396f56d2574d84a941472d55f5d"
+    },
+    {
+      "path": "results/pre_strike_application/20261128-strike-multileague-01/extraction_checks.json",
+      "bytes": 2791,
+      "sha256": "16f8aca1c0aa450595a36c8c6a1ffc3dd13259bd0fc37403e055d053e3eb6568"
+    },
+    {
+      "path": "results/pre_strike_application/20261128-strike-multileague-01/metrics.json",
+      "bytes": 148985,
+      "sha256": "2d38048916c25dd44dbb6c7679c199529b002d9b2778d51abb1494345710ab69"
+    },
+    {
+      "path": "results/pre_strike_application/20261128-strike-multileague-01/pl_yoy_teams.csv",
+      "bytes": 4675,
+      "sha256": "da037b241b042eb376136fa4c06e53b77a37f9b925100e4ea430d36ecab2d516"
+    },
+    {
+      "path": "results/pre_strike_application/20261128-strike-multileague-01/replication_by_league.csv",
+      "bytes": 2708,
+      "sha256": "3bb1d93a522a32875a2d6f2a3f78433e376e774e6ae5d98c72955f99f413eb92"
+    },
+    {
+      "path": "results/pre_strike_application/20261128-strike-multileague-01/spatial_grid.csv",
+      "bytes": 5559,
+      "sha256": "d67433de2725213ea828bf5405988df90e6aa2f36a5e8d98c3ac414492dc9e01"
+    },
+    {
+      "path": "results/pre_strike_application/20261128-strike-multileague-01/teams_by_league.csv",
+      "bytes": 16885,
+      "sha256": "62fc3b708f4feb3e6b08c9676d01beb5a2907fec709820dc1d594b26f3d295dc"
+    },
+    {
+      "path": "results/pre_strike_application/20261128-strike-multileague-01/zone_balance_matrix.csv",
+      "bytes": 2982,
+      "sha256": "4d3a1c64abc82ca97b85793d4f2ff8f76dff658e3ffebf6262c57443b268f22d"
+    },
+    {
+      "path": "results/temporal_models/20261124-ball-arms-all-01/cells.csv",
+      "bytes": 32239,
+      "sha256": "d0382ae191369129c3648bfbdb7526b1fe33a1b6241076b2be60ffb8c665acb4"
+    },
+    {
+      "path": "results/temporal_models/20261124-ball-arms-all-01/construction_checks.json",
+      "bytes": 2595,
+      "sha256": "56312adf2a542e97214a20b2351b1b37a030463baf50fb40275e0860a9ec398b"
+    },
+    {
+      "path": "results/temporal_models/20261124-ball-arms-all-01/contrasts.csv",
+      "bytes": 50823,
+      "sha256": "78770a733c849040a394847b1ce2c9f6fcac0897c4133d69c223d89119c47be7"
+    },
+    {
+      "path": "results/temporal_models/20261124-ball-arms-all-01/coverage.json",
+      "bytes": 131,
+      "sha256": "5d306512748bcd1ed7389d79cee697f643754a880a26791a729834d52ae81620"
+    },
+    {
+      "path": "results/temporal_models/20261124-ball-arms-all-01/metrics.csv",
+      "bytes": 43793,
+      "sha256": "48bcbd6db5b48f6c6a3abcee8bcf5065aef18e7570cba5cd653c891e7d2e4593"
+    },
+    {
+      "path": "results/temporal_models/20261124-ball-arms-all-01/posthoc_vs_lr_sequence.csv",
+      "bytes": 11007,
+      "sha256": "f7bdff93caeece905873f53eb9d726f80e0d58da1715643b8453545b1c5545c3"
+    },
+    {
+      "path": "results/temporal_models/20261124-ball-arms-all-01/readings_p0p6.csv",
+      "bytes": 6354,
+      "sha256": "74d34c343fb43c8b84f59732b6cb2bef6a808ffabbc416849c9ab7df4fed78cc"
+    },
+    {
+      "path": "results/temporal_models/20261124-ball-arms-all-01/replication_gates.csv",
+      "bytes": 5436,
+      "sha256": "42f0c32efc4bef21eef58a7be85e44811e17f747edd8bff7a0a63a0e017240e1"
+    },
+    {
+      "path": "results/temporal_models/20261124-ball-arms-all-01/summary.json",
+      "bytes": 838,
+      "sha256": "b439a743533f225a008475b2f95b9472cff877a52191ec8e783a3f61f89cf838"
+    },
+    {
+      "path": "results/temporal_models/20261124-ball-direction-01/cells.csv",
+      "bytes": 1470,
+      "sha256": "82418580685237096949d965e6e576f6308fc52547e600819dd78432ea7745b0"
+    },
+    {
+      "path": "results/temporal_models/20261124-ball-direction-01/construction_checks.json",
+      "bytes": 1895,
+      "sha256": "99cdabf9d40af77423f8b81b27c14c397c8dbb395a447c76239892069c863660"
+    },
+    {
+      "path": "results/temporal_models/20261124-ball-direction-01/contrasts.csv",
+      "bytes": 5930,
+      "sha256": "ce941d16906891a71bc54f13b451c75232d1ee0d1125fd3d927cd0c100cfe6f1"
+    },
+    {
+      "path": "results/temporal_models/20261124-ball-direction-01/metrics.csv",
+      "bytes": 1255,
+      "sha256": "bca5e6404b681f3e3b162924dcfc36f5e14f9edc263b96fdae4849ae58d9ef8c"
+    },
+    {
+      "path": "results/temporal_models/20261124-ball-direction-01/replication_gate.json",
+      "bytes": 1249,
+      "sha256": "a4d426a4447595c720aca3dd3ee30210f8dfc7ba3919a4cb17e0a82c34cb6b18"
+    },
+    {
+      "path": "results/temporal_models/20261124-ball-direction-01/summary.json",
+      "bytes": 2935,
+      "sha256": "5ba444f079389b7530b942027403d261ea0900fff1e5205aa7f0d5e4095ca561"
+    },
+    {
+      "path": "results/temporal_models/20261124-ballfree-global-01/config.json",
+      "bytes": 16243,
+      "sha256": "80be655b84c4c7d8c3617df2eb4d6e388fbe2626cb2d883c8b01e1a0ff99c2fd"
+    },
+    {
+      "path": "results/temporal_models/20261124-ballfree-global-01/fold_diagnostics.csv",
+      "bytes": 34002,
+      "sha256": "fb132b0c6d6b916e976ef7e7abe51b1c38868e02f9b613d67045dca09eb11122"
+    },
+    {
+      "path": "results/temporal_models/20261124-ballfree-global-01/leak_tests.json",
+      "bytes": 9983,
+      "sha256": "1a35cb79737fb4f2fb20439eaecb43063a48be8be4be3a2fb6f407e3b935cd28"
+    },
+    {
+      "path": "results/temporal_models/20261124-ballfree-global-01/metrics.json",
+      "bytes": 13788,
+      "sha256": "fadc72c8d2c02e8b9596435ed9e045ca9c548d892f8262d9bd1e4caa63bc0a4c"
+    },
+    {
+      "path": "results/temporal_models/20261124-ballfree-global-01/model_metrics.csv",
+      "bytes": 17956,
+      "sha256": "521b61d1873fc60df2b6c4237b0d6d99cde968ee1977b5f5b7ce0e8c15212ae2"
+    },
+    {
+      "path": "results/temporal_models/20261124-ballfree-global-01/paired_contrasts.csv",
+      "bytes": 36484,
+      "sha256": "ad6c9134861ad427379e20c3a77e278b0bf22d4ffdad1a539a35a4b2997b3ac7"
+    },
+    {
+      "path": "results/temporal_models/20261124-ballfree-global-01/refit_vs_reference_metrics.csv",
+      "bytes": 4500,
+      "sha256": "13be970509d2f9498b9a94b1805601a085eb5eaf683af48795505d88ba1e8336"
+    },
+    {
+      "path": "results/temporal_models/20261124-ballfree-global-01/replication_gate.json",
+      "bytes": 15140,
+      "sha256": "dbd42854f20825bfa6bfc20cb76760ad6fb9453476d347bbc3a7e6a95485eec8"
+    },
+    {
+      "path": "results/temporal_models/20261124-ballfree-global-01/validation.json",
+      "bytes": 1497,
+      "sha256": "687cb75c8cc4a96a37c7a81f30056df9a92961b4097d27787f49054e4ad52cb8"
+    },
+    {
+      "path": "results/temporal_models/20261124-ballfree-pl-01/calibrators.csv",
+      "bytes": 4865,
+      "sha256": "854982bda223961550d83a48f020404696a39e19d72d362781aba31237e7f6dd"
+    },
+    {
+      "path": "results/temporal_models/20261124-ballfree-pl-01/config.json",
+      "bytes": 1896,
+      "sha256": "600caee810faf867796c3e9af13fdf9fd2f3f3d872453eb02eebeded1324418e"
+    },
+    {
+      "path": "results/temporal_models/20261124-ballfree-pl-01/contrasts.csv",
+      "bytes": 73248,
+      "sha256": "7d36b85693e0c65dec421fa0554ec836d09c3a944d8f32d9ae79d44f87b028eb"
+    },
+    {
+      "path": "results/temporal_models/20261124-ballfree-pl-01/leak_tests.json",
+      "bytes": 15113,
+      "sha256": "5936723260f488784b4ae43a3b5704e56f3bb72fe25dc691facef5a1bad8e7bc"
+    },
+    {
+      "path": "results/temporal_models/20261124-ballfree-pl-01/metrics.csv",
+      "bytes": 27548,
+      "sha256": "c6aeaacfa13ee535144745175e90454a37b5637dc2e3f359cf1db661e91262cf"
+    },
+    {
+      "path": "results/temporal_models/20261124-ballfree-pl-01/metrics.json",
+      "bytes": 136778,
+      "sha256": "63b5ce4bb3e3be1fc740e1ffaf769d5739d1894240ff718754dd4b50de8fa479"
+    },
+    {
+      "path": "results/temporal_models/20261124-ballfree-pl-01/replication_gate.json",
+      "bytes": 15629,
+      "sha256": "3575fb3dda9a5696fdc512d6adfcd98b741075c3c469082c40904f84fadbd358"
+    },
+    {
+      "path": "results/temporal_models/20261124-ballfree-pl-01/validation.json",
+      "bytes": 12906,
+      "sha256": "28279ff4fbfc25da7e3df8e960125ae69266bee79d62ca8ff93597b3f9cdd722"
+    },
+    {
+      "path": "results/temporal_models/20261125-early-rule-ballfree-01/composition.csv",
+      "bytes": 1166,
+      "sha256": "a2cbe913564f8d88cd9bc320cf8065823cac15762962b15f3b9bed8422432506"
+    },
+    {
+      "path": "results/temporal_models/20261125-early-rule-ballfree-01/contrasts.csv",
+      "bytes": 6816,
+      "sha256": "2891a39d97ad01ed0e711e3719de43dd7bdfdeb02d13378f99ccea6d8f235bb6"
+    },
+    {
+      "path": "results/temporal_models/20261125-early-rule-ballfree-01/emission.csv",
+      "bytes": 1310,
+      "sha256": "a4d63534e5adbcddd462b598ea13feec540cb525d199dcc666e101574d50f685"
+    },
+    {
+      "path": "results/temporal_models/20261125-early-rule-ballfree-01/freeze.json",
+      "bytes": 439,
+      "sha256": "8be462b78da4332d4be33ae8e207d145e05d28db5f88fe7c859cd0a7aa375dfa"
+    },
+    {
+      "path": "results/temporal_models/20261125-early-rule-ballfree-01/gate.json",
+      "bytes": 505,
+      "sha256": "9edd52037d9147d7c212d613769032498dd29530b2319f298fcb69c77601b5b0"
+    },
+    {
+      "path": "results/temporal_models/20261125-early-rule-ballfree-01/metrics.csv",
+      "bytes": 8085,
+      "sha256": "286b731b2eb5ab8a6ca6d83ffcb97cb81ad26facc9b5daf886358d79fa7bd9d4"
+    },
+    {
+      "path": "results/temporal_models/20261125-early-rule-ballfree-01/summary.json",
+      "bytes": 796,
+      "sha256": "b0002e63cb2ce4ef7c4dc4ee2dde3d0e24b1c7408ce47e6a1d63bf307bc28743"
+    },
+    {
+      "path": "results/temporal_models/20261125-early-rule-ballfree-01/thresholds.json",
+      "bytes": 895,
+      "sha256": "46686b461ad039fb99e1cdbe58c52baf875ad13d212105ad2342359f9444c04b"
+    },
+    {
+      "path": "results/temporal_models/20261128-tactical-and-shot-01/cells.csv",
+      "bytes": 15388,
+      "sha256": "6699995cd4d78f29f5a8eb5362a5658f209e67db52a875ba836b4fb6399a0118"
+    },
+    {
+      "path": "results/temporal_models/20261128-tactical-and-shot-01/construction_checks.json",
+      "bytes": 10804,
+      "sha256": "599a92cba781409ff2f45b86485cc16999389297f166a6bb640153cec49c9681"
+    },
+    {
+      "path": "results/temporal_models/20261128-tactical-and-shot-01/contrasts.csv",
+      "bytes": 40370,
+      "sha256": "e62c1a8e2b2a665442b6c9474e3ec54cfec10c00cf39f3f1e619366ba5cee3be"
+    },
+    {
+      "path": "results/temporal_models/20261128-tactical-and-shot-01/coverage.json",
+      "bytes": 314,
+      "sha256": "221f04b959191ee03784d4756f89aff6658a38a8c132e9a887193d0ae42af674"
+    },
+    {
+      "path": "results/temporal_models/20261128-tactical-and-shot-01/metrics.csv",
+      "bytes": 17757,
+      "sha256": "38fcee0da5c136e3863eebfb8eaab3d4e028006d3d6e7d1cf563862a0f9b0842"
+    },
+    {
+      "path": "results/temporal_models/20261128-tactical-and-shot-01/metrics.json",
+      "bytes": 182118,
+      "sha256": "9d4f0d1ddacaabd7b23488edd8950e45b5301c9ad76cded10097470a11b26de8"
+    },
+    {
+      "path": "results/temporal_models/20261128-tactical-and-shot-01/replication_gates.csv",
+      "bytes": 1616,
+      "sha256": "985eeb6d0d6d77ec270927fa1204e4ad8d108aaaee07545f9bb97550da48e5c1"
+    },
+    {
+      "path": "results/temporal_models/20261128-tactical-and-shot-01/validation.json",
+      "bytes": 6934,
+      "sha256": "e4064bb18104fc8ca24dcfb196c67c62a7bd24eac9c6bbce793d2a8ed7771bd0"
+    },
+    {
+      "path": "results/temporal_models/20261129-reviewer-sensitivity-01/analysis_a_multileague.csv",
+      "bytes": 1457,
+      "sha256": "9ee3f1dc7d1ee723c40e96fd28be39e262dca738b64d70fbf7370e915dc53821"
+    },
+    {
+      "path": "results/temporal_models/20261129-reviewer-sensitivity-01/analysis_a_pl_yoy_clubs.csv",
+      "bytes": 5488,
+      "sha256": "4a276ee08a63ef1ee799cd2d1fb2e87860e77eb7cef0b7e1830c37a12c30b602"
+    },
+    {
+      "path": "results/temporal_models/20261129-reviewer-sensitivity-01/analysis_a_summary.csv",
+      "bytes": 4112,
+      "sha256": "2f5f78b4885ed5d84cc32c33083339bd0a20591923e8dcea308de8ae39477ea8"
+    },
+    {
+      "path": "results/temporal_models/20261129-reviewer-sensitivity-01/analysis_b_calibration.csv",
+      "bytes": 9323,
+      "sha256": "7ef275f019a9b7368aac4a5810318e7fc33343691a6d9f1820b14708a9281aaa"
+    },
+    {
+      "path": "results/temporal_models/20261129-reviewer-sensitivity-01/analysis_b_contrasts.csv",
+      "bytes": 8471,
+      "sha256": "39c7a35a3b223de8191f4761ec1f490e5a7d95d7357ccccbf92e680f523cfb8c"
+    },
+    {
+      "path": "results/temporal_models/20261129-reviewer-sensitivity-01/analysis_b_models.csv",
+      "bytes": 17466,
+      "sha256": "f8f462ad203d45fce37bbbf369b3651180d8d8ae9cc2ae49498320cb5e7580c6"
+    },
+    {
+      "path": "results/temporal_models/20261129-reviewer-sensitivity-01/analysis_c2_stratification.csv",
+      "bytes": 3694,
+      "sha256": "59215a18ad982ee91c3db80604c07ccdc2462c850ece36c773cac9d0192da11c"
+    },
+    {
+      "path": "results/temporal_models/20261129-reviewer-sensitivity-01/analysis_c3_raw_players_chord.csv",
+      "bytes": 55829,
+      "sha256": "25f617ec65db04a366c2a45673b8c8e7f8efab4da15271e1f987e31d8880f0e0"
+    },
+    {
+      "path": "results/temporal_models/20261129-reviewer-sensitivity-01/analysis_c4_dfl_optical.csv",
+      "bytes": 1219,
+      "sha256": "2d8a3f5e0340a5504c7f9bf6468dbcf65e6b94b2c2b434b4400b37f423ae1f4a"
+    },
+    {
+      "path": "results/temporal_models/20261129-reviewer-sensitivity-01/metrics.json",
+      "bytes": 317259,
+      "sha256": "65567900e8813dcc79545458843f5b76d67c15de41f6c9428ab74922ac23066e"
+    },
+    {
+      "path": "scripts/reference_pipelines/audit_metrica.py",
+      "bytes": 17269,
+      "sha256": "76edda7644d7572bc1e4bd8c08b9a7ba5fc66ce06ed727e952c90f4cc0d165d7"
+    },
+    {
+      "path": "scripts/reference_pipelines/audit_skillcorner.py",
+      "bytes": 25097,
+      "sha256": "89ad45d64b8d5faef1f53cb210989a8ecc8104b33714d1009970f184c76f7cd7"
+    },
+    {
+      "path": "scripts/reference_pipelines/campaign_all_models.py",
+      "bytes": 29977,
+      "sha256": "7f85f0172b1078f5ea7e1d57c352c8b8a71b6a5191999eb45c1de1be85b6dd56"
+    },
+    {
+      "path": "scripts/reference_pipelines/run_analysis_ab.py",
+      "bytes": 55781,
+      "sha256": "4e64f0d13777bf8ff717da189dc7510bd6759b4f7e689962c68d340cab3e60d2"
+    },
+    {
+      "path": "scripts/reference_pipelines/run_analysis_c.py",
+      "bytes": 48880,
+      "sha256": "22f7fbc61bb3f7cdcd6f6b3f087aa732a8144967938413c0c93fef3c2955d1f8"
+    },
+    {
+      "path": "scripts/reference_pipelines/run_tactical_and_shot.py",
+      "bytes": 37557,
+      "sha256": "36961a477c35d035975bc3acf6047ed5e0d640d0278281d7526830274438387e"
+    },
+    {
+      "path": "scripts/reference_pipelines/spatial_entropy_reference.py",
+      "bytes": 1706,
+      "sha256": "af70dab582204e3093fee6a397ea56c34a543627c31c55b5fc7931266808f759"
+    },
+    {
+      "path": "scripts/reference_pipelines/spatial_pitch_control_reference.py",
+      "bytes": 1597,
+      "sha256": "2db1a8393dd88835a7db0ceaccc434497dae81d7846e5e83e499336db3fe3f7d"
+    },
+    {
+      "path": "scripts/reference_pipelines/study_multileague.py",
+      "bytes": 44488,
+      "sha256": "3a237e317c3d0edbca18a2d30a6136e6f9fa763dcf9f57b258657be71255b9ee"
+    },
+    {
+      "path": "scripts/refit_clean_baseline.py",
+      "bytes": 8387,
+      "sha256": "575827bb5199a5b8242adf38e779aa510e88104bf4c2ab2b1f37a2f897c887e9"
+    },
+    {
+      "path": "scripts/reproduce_headline_metrics.py",
+      "bytes": 33105,
+      "sha256": "233082f461d54d77d00005d3a2efb9026fbaa9bd7f7a6a538473132111ad88bf"
+    },
+    {
+      "path": "tools/audit_ball_feed.py",
+      "bytes": 37934,
+      "sha256": "f363d69638da5e2a46b2af8ab0120eb175868a188e12381f6b4634c40c856c35"
+    },
+    {
+      "path": "tools/sample_ball_segments.csv",
+      "bytes": 3766,
+      "sha256": "60c6ad5956a0f793887c94a6bf58018bf15de0d1dfb6a24c32acd620d102d1af"
+    },
+    {
+      "path": "tools/test_audit_ball_feed.py",
+      "bytes": 13311,
+      "sha256": "dc1cc01c8357633488e9a031ea7301c8e004b2f22f4e8498d8dd4bd951499c65"
+    }
+  ]
+}
